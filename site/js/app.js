@@ -80,7 +80,7 @@
     var bar = document.createElement('header');
     bar.className = 'stage-bar';
     var nav = SCREENS.map(function (s) { return '<a href="' + s[1] + '"' + (s[0] === id ? ' class="on"' : '') + '>' + s[0] + '</a>'; }).join('');
-    bar.innerHTML = '<a href="../index.html">' + icon('back') + ' All screens</a>' +
+    bar.innerHTML = '<a href="../index.html">' + icon('back') + ' Learnora home</a>' +
       '<span class="title">' + id + ' · ' + SCREENS[idx][2] + '</span><span class="spacer"></span><nav>' + nav + '</nav>';
     document.body.insertBefore(bar, document.body.firstChild);
     document.addEventListener('keydown', function (e) {

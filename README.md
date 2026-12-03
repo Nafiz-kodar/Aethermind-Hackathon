@@ -43,7 +43,7 @@ Under the competition rules, backend, database, API and AI code is developed in 
 
 ## Screens
 
-The prototype has 14 screens across the teacher, child and parent journeys. Open the [live demo](https://learnora-lexic.netlify.app/) to see them all, then use the **← / →** arrow keys to move between screens.
+The [live demo](https://learnora-lexic.netlify.app/) opens on the Learnora home page. It includes an animated read-aloud demo, previews of each skill, and pricing. From **Try the demo**, visitors enter the app as a teacher, a child or a parent. Inside the app, the **← / →** arrow keys move between the 14 screens.
 
 | # | Screen | User | Device |
 |---|---|---|---|
@@ -74,11 +74,11 @@ The prototype has 14 screens across the teacher, child and parent journeys. Open
 ```
 .
 ├── site/                 Website root (published by Netlify)
-│   ├── index.html        Landing page with an overview of every screen
+│   ├── index.html        Learnora home page
 │   ├── 404.html          Not-found page
 │   ├── screens/          The 14 product screens
-│   ├── css/              Design tokens and component styles
-│   ├── js/               Icons, navigation and layout scaling
+│   ├── css/              Design tokens, app components and home page styles
+│   ├── js/               Icons, app navigation and the home page demo
 │   ├── data/             Simulated class, curriculum and lesson data
 │   └── assets/           Illustrations
 ├── netlify.toml          Hosting configuration and HTTP headers

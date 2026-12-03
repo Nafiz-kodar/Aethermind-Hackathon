@@ -2,56 +2,293 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Learnora · Round 1 mockup v2</title>
+<title>Learnora: every lesson listens</title>
+<meta name="description" content="Learnora teaches reading, writing, listening and speaking to children in Grades 1 to 5, and spots the early signs of dyslexia while they learn.">
+<meta property="og:title" content="Learnora: every lesson listens">
+<meta property="og:description" content="Language skills for Grades 1 to 5, with the early signs of dyslexia spotted in everyday lessons.">
+<meta property="og:image" content="assets/companion-cheer.svg">
 <link rel="icon" type="image/svg+xml" href="assets/companion-happy.svg">
 <link rel="stylesheet" href="css/app.css">
-<style>
-  body { background: var(--color-bg-canvas); }
-  .page-wrap { max-width: 1240px; margin: 0 auto; padding: 48px 32px 80px; display: flex; flex-direction: column; gap: 32px; }
-  .hero { display: flex; gap: 32px; align-items: center; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 24px; }
-  .shot { background: var(--color-bg-surface); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); overflow: hidden; display: flex; flex-direction: column; transition: box-shadow .2s, transform .2s; color: inherit; }
-  .shot:hover { box-shadow: var(--shadow-lift); transform: translateY(-2px); }
-  .thumb { position: relative; width: 100%; aspect-ratio: 1472 / 932; overflow: hidden; background: #E9ECEF; }
-  .thumb iframe { position: absolute; top: 0; left: 0; width: 1472px; height: 932px; border: 0; transform-origin: 0 0; pointer-events: none; }
-  .shot .m { padding: 14px 18px 18px; display: flex; flex-direction: column; gap: 4px; }
-  .flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font: 500 14px/1.4 var(--font-ui); color: var(--color-text-secondary); }
-  .flow span.step { background: var(--color-bg-surface); box-shadow: var(--shadow-card); border-radius: 999px; padding: 6px 14px; }
-</style>
+<link rel="stylesheet" href="css/landing.css">
 </head>
-<body>
-<div class="page-wrap">
-  <div class="hero">
-    <img class="companion lg glow" src="assets/companion-cheer.svg" alt="">
-    <div class="col gap-sm">
-      <span class="t-label-s c-3">AETHERMIND 2026 · ROUND 1 · STATIC MOCKUP · V2</span>
-      <h1 class="t-display-xl">Learnora: every lesson listens</h1>
-      <p class="t-heading-m c-brand">A platform for children’s language skills, helping identify the signs of dyslexia early.</p>
-      <p class="t-body-l c-2" style="max-width:720px">Reading, writing, listening and speaking for every child from Grade 1 to Grade 5. Teachers assign ready-made lessons by class and level, every child gets their own version, and every lesson listens. Parents and teachers see what to do next.</p>
-      <div class="row wrap gap-sm">
-        <a class="btn btn-primary" href="screens/01-create-classroom.html"><i data-icon="eye"></i>Start the walkthrough</a>
+<body class="lp">
+<div class="skillbar" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+<header class="wrap nav">
+  <a class="logo" href="./"><span class="mark"></span>Learnora</a>
+  <nav class="links" aria-label="Main">
+    <a href="#skills">The four skills</a>
+    <a href="#teachers">For schools</a>
+    <a href="#parents">For parents</a>
+    <a href="#pricing">Pricing</a>
+  </nav>
+  <div class="end">
+    <a class="btn btn-ghost" href="#demo">Log in</a>
+    <a class="btn btn-primary" href="#demo">Try the demo</a>
+  </div>
+</header>
+
+<main>
+  <!-- Hero: a child reads, Learnora listens -->
+  <section class="wrap hero">
+    <div>
+      <h1>Every lesson listens.</h1>
+      <p class="lede">Learnora teaches reading, writing, listening and speaking to children in Grades 1 to 5, and spots the early signs of dyslexia while they learn.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#demo"><i data-icon="play"></i>Try the demo</a>
+        <a class="btn btn-secondary" href="#teachers">See it for your school</a>
+      </div>
+      <p class="who">For schools, learning centres and families in Bangladesh. English lessons, reports in English and বাংলা.</p>
+    </div>
+
+    <div class="stagecol">
+      <div class="reader" id="reader">
+        <div class="top">
+          <span class="strand s-read" style="font-size:13px;padding:5px 12px"><i data-icon="book"></i>Read</span>
+          <span class="t">The monsoon passage, Grade 2</span>
+          <span class="chip chip-companion status" id="status"><i data-icon="mic"></i><span>Listening</span></span>
+        </div>
+        <p class="passage" id="passage">It is the rainy season. Rain falls on the green trees. The river is deep. Rana sees a boat on the stream. Rana stays home and reads.</p>
+        <div class="slot" id="slot" aria-live="polite">
+          <img class="companion" src="assets/companion-listening.svg" alt="">
+          <p>Read the story out loud. I’ll follow along.</p>
+        </div>
+        <div class="foot">
+          <span>Ayaan, Grade 2B, reading aloud</span>
+          <button class="replay" id="replay" type="button"><i data-icon="play"></i>Play again</button>
+        </div>
       </div>
     </div>
+  </section>
+
+  <!-- Problem -->
+  <div class="band-dark">
+    <section class="wrap sec">
+      <div>
+        <h2>In a class of 30, about 2 children show signs of dyslexia.</h2>
+        <p class="intro">Most are never checked. They fall behind quietly, and by the time anyone notices, years have passed. Help works best in Grade 1 and 2, so that’s where Learnora starts.</p>
+        <div class="facts">
+          <div><b>51%</b><span>of 10-year-olds in Bangladesh can’t read and understand a simple text.</span></div>
+          <div><b>2×</b><span>the reading gains when help starts in Grade 1 or 2 instead of Grade 3.</span></div>
+        </div>
+        <p class="src">Sources: 7 in 100 children, Yang et al. 2022. Learning poverty, World Bank 2024. Early help, Lovett et al. 2017, Journal of Educational Psychology.</p>
+      </div>
+      <div>
+        <div class="class30" role="img" aria-label="30 dots for 30 children, 2 of them highlighted"></div>
+        <p class="class30-cap">One Grade 2 class. The two yellow dots are the children Learnora helps a teacher find in the first term.</p>
+      </div>
+    </section>
   </div>
 
-  <div class="flow"><span class="step">Teacher picks a lesson by class and level</span>→<span class="step">Each child gets their own version</span>→<span class="step">Child reads, writes, listens and speaks</span>→<span class="step">Signs of dyslexia are spotted early</span>→<span class="step">Parent and teacher see progress</span></div>
+  <!-- The four skills -->
+  <section class="wrap sec" id="skills">
+    <h2>Four skills, in short lessons a child enjoys.</h2>
+    <p class="intro">Each lesson takes about ten minutes on a tablet or phone. While a child reads, writes, listens and speaks, Learnora checks every try and adapts the next lesson to their level.</p>
 
-  <div class="grid" id="grid"></div>
-</div>
-<script>
-  var DEV = { '01': 'Desktop · teacher', '01b': 'Desktop · teacher', '02': 'Desktop · teacher', '03': 'Desktop · teacher', '04': 'Tablet · child', '05a': 'Tablet · child', '05b': 'Tablet · child', '05c': 'Tablet · child', '05d': 'Tablet · child', '05e': 'Tablet · child (Grade 1)', '06': 'Desktop · teacher', '07': 'Desktop · teacher', '08': 'Phone · parent', '09': 'Desktop · school / parent' };
-</script>
+    <div class="skills">
+      <div class="tablist" role="tablist" aria-label="Skills">
+        <button class="tab" role="tab" aria-selected="true" aria-controls="skillpanel" data-src="screens/05a-child-read.html" data-label="the Read lesson">
+          <span class="tile s-read"><i data-icon="book"></i></span><span class="nm">Read</span>
+          <span class="ds">Your child reads a short passage aloud. Learnora follows word by word and helps with hard words, sound by sound.</span>
+        </button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="skillpanel" data-src="screens/05b-child-write.html" data-label="the Write lesson" tabindex="-1">
+          <span class="tile s-write"><i data-icon="pencil"></i></span><span class="nm">Write</span>
+          <span class="ds">Write on the screen, or on paper and upload a photo. Learnora checks letter shapes, spelling, and letters that flip, like b and d.</span>
+        </button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="skillpanel" data-src="screens/05c-child-listen.html" data-label="the Listen lesson" tabindex="-1">
+          <span class="tile s-listen"><i data-icon="headphones"></i></span><span class="nm">Listen</span>
+          <span class="ds">Hear a short sentence, pick the picture that matches, then build the sentence from word cards.</span>
+        </button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="skillpanel" data-src="screens/05d-child-speak.html" data-label="the Speak lesson" tabindex="-1">
+          <span class="tile s-speak"><i data-icon="mic"></i></span><span class="nm">Speak</span>
+          <span class="ds">Retell a story in order: first, next, then. The recording gets gentle feedback on what was said and how smoothly.</span>
+        </button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="skillpanel" data-src="screens/05e-child-g1-sounds.html" data-label="the Grade 1 sound game" tabindex="-1">
+          <span class="tile wash-companion"><i data-icon="sparkle"></i></span><span class="nm">Grade 1 sounds</span>
+          <span class="ds">The youngest learners play with sounds first: is it “sh” or “ch”? Then they trace the letters with a finger.</span>
+        </button>
+      </div>
+
+      <div class="preview" id="skillpanel" role="tabpanel">
+        <a class="screen" id="skilllink" href="screens/05a-child-read.html">
+          <iframe id="skillframe" title="Preview of the Read lesson" src="screens/05a-child-read.html?embed" tabindex="-1" loading="lazy"></iframe>
+        </a>
+        <div class="under">
+          <span>The child’s screen on a tablet</span>
+          <a class="textlink" id="skillopen" href="screens/05a-child-read.html">Open the Read lesson</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="wrap sec" style="padding-top:0">
+    <h2>How a week with Learnora works.</h2>
+    <ol class="steps5">
+      <li><b>Teacher assigns a lesson</b><span>Pick from ready-made lessons by class, term and unit, or build your own.</span></li>
+      <li><b>Each child gets their version</b><span>Same story, same goal, set at each child’s level.</span></li>
+      <li><b>Learnora checks every try</b><span>Reading, writing, listening and speaking are each scored as the child works.</span></li>
+      <li><b>The next lesson adapts</b><span>More practice where a child needs it. Signs that keep showing are flagged.</span></li>
+      <li><b>Everyone sees what’s next</b><span>Teachers get class insights. Parents get a weekly report and a five-minute home activity.</span></li>
+    </ol>
+  </section>
+
+  <!-- Teachers -->
+  <section class="wrap sec" id="teachers" style="padding-top:0">
+    <div class="aud">
+      <div>
+        <h2>See the whole class at a glance.</h2>
+        <p class="intro">Learnora shows every child across the four skills, groups children who need the same help, and runs a short Term check so nobody slips through.</p>
+        <ul>
+          <li><i data-icon="check"></i>Ready-made lessons for Grade 1 to 5, mapped to the school year</li>
+          <li><i data-icon="check"></i>Groups and next steps suggested for you each week</li>
+          <li><i data-icon="check"></i>Signs of dyslexia flagged early, with a re-check six weeks later</li>
+        </ul>
+        <a class="textlink" href="screens/07-teacher-insights.html">Open the teacher dashboard</a>
+      </div>
+      <div class="panel-col">
+        <div class="panel">
+          <div class="cls-head"><span class="t-heading-s">Grade 2B, this week</span><span class="t-body-s c-3">32 children</span></div>
+          <table class="cls">
+            <thead><tr><th scope="col">Child</th><th scope="col">Read</th><th scope="col">Write</th><th scope="col">Listen</th><th scope="col">Speak</th><th scope="col"><span class="sr-only">Status</span></th></tr></thead>
+            <tbody>
+              <tr><td>Nadia</td><td><span class="cell lv-m"></span></td><td><span class="cell lv-m"></span></td><td><span class="cell lv-m"></span></td><td><span class="cell lv-m"></span></td><td class="st"><span class="band band-good sm">On track</span></td></tr>
+              <tr><td>Rafi</td><td><span class="cell lv-m"></span></td><td><span class="cell lv-d"></span></td><td><span class="cell lv-m"></span></td><td><span class="cell lv-m"></span></td><td class="st"><span class="band band-good sm">On track</span></td></tr>
+              <tr><td>Ayaan</td><td><span class="cell lv-d"></span></td><td><span class="cell lv-n"></span></td><td><span class="cell lv-m"></span></td><td><span class="cell lv-m"></span></td><td class="st"><span class="band band-watch sm">Watch</span></td></tr>
+              <tr><td>Tasnim</td><td><span class="cell lv-m"></span></td><td><span class="cell lv-m"></span></td><td><span class="cell lv-d"></span></td><td><span class="cell lv-m"></span></td><td class="st"><span class="band band-good sm">On track</span></td></tr>
+              <tr><td>Imran</td><td><span class="cell lv-n"></span></td><td><span class="cell lv-n"></span></td><td><span class="cell lv-d"></span></td><td><span class="cell lv-m"></span></td><td class="st"><span class="band band-refer sm">Refer</span></td></tr>
+            </tbody>
+          </table>
+          <div class="legend"><span><i style="background:var(--leaf-500)"></i>Mastered</span><span><i style="background:var(--sun-400)"></i>Developing</span><span><i style="background:var(--coral-500)"></i>Needs help</span></div>
+          <div class="alert"><i data-icon="alert"></i><span><b>3 children reverse b and d.</b> Try the “bed” letter game with them as a group on Tuesday.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Parents -->
+    <div class="aud flip" id="parents">
+      <div class="panel-col">
+        <div class="phone">
+          <div class="ph-top"><span class="mark"></span><span class="nm">Learnora</span>
+            <div class="langs" role="group" aria-label="Report language">
+              <button type="button" aria-pressed="true" data-lang="en">EN</button>
+              <button type="button" aria-pressed="false" data-lang="bn" class="bn" lang="bn">বাংলা</button>
+            </div>
+          </div>
+          <div data-report="en">
+            <div class="pc">
+              <h3>Ayaan’s week</h3>
+              <span class="sub">5 of 5 lessons, 48 minutes of practice, 12 new stars</span>
+              <div class="pm"><span>Listening</span><div class="track"><div class="bar good" style="width:86%"></div></div><em class="c-good">Strong</em></div>
+              <div class="pm"><span>Speaking</span><div class="track"><div class="bar good" style="width:78%"></div></div><em class="c-good">Strong</em></div>
+              <div class="pm"><span>Reading</span><div class="track"><div class="bar watch" style="width:55%"></div></div><em class="c-watch">Growing</em></div>
+              <div class="pm"><span>Writing</span><div class="track"><div class="bar watch" style="width:48%"></div></div><em class="c-watch">Growing</em></div>
+            </div>
+            <div class="pc home" style="margin-top:14px"><b>Try at home, 5 minutes</b><p>Rain-word hunt: find things with the “ee” sound at home or outside, like tree, green, sheep and three.</p></div>
+          </div>
+          <div data-report="bn" lang="bn" hidden>
+            <div class="pc" lang="bn">
+              <h3>আয়ানের সপ্তাহ</h3>
+              <span class="sub">৫টির মধ্যে ৫টি পাঠ, ৪৮ মিনিট অনুশীলন, ১২টি নতুন তারা</span>
+              <div class="pm"><span>শোনা</span><div class="track"><div class="bar good" style="width:86%"></div></div><em class="c-good">খুব ভালো</em></div>
+              <div class="pm"><span>বলা</span><div class="track"><div class="bar good" style="width:78%"></div></div><em class="c-good">খুব ভালো</em></div>
+              <div class="pm"><span>পড়া</span><div class="track"><div class="bar watch" style="width:55%"></div></div><em class="c-watch">এগোচ্ছে</em></div>
+              <div class="pm"><span>লেখা</span><div class="track"><div class="bar watch" style="width:48%"></div></div><em class="c-watch">এগোচ্ছে</em></div>
+            </div>
+            <div class="pc home" style="margin-top:14px"><b>বাড়িতে চেষ্টা করুন, ৫ মিনিট</b><p>বৃষ্টির শব্দ খোঁজা: বাড়িতে বা বাইরে “ee” ধ্বনির জিনিস খুঁজুন, যেমন tree, green, sheep, three।</p></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h2>A weekly report parents can act on.</h2>
+        <p class="intro">Every week, parents see how their child did in each skill and get one short activity to do together at home. Reports come in English or বাংলা.</p>
+        <ul>
+          <li><i data-icon="check"></i>Plain words, no jargon or scores to decode</li>
+          <li><i data-icon="check"></i>A message thread with the class teacher</li>
+          <li><i data-icon="check"></i>A free reading check every three months, even without a school plan</li>
+        </ul>
+        <a class="textlink" href="screens/08-parent-portal.html">Open the parent app</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safety -->
+  <section class="wrap sec" style="padding-top:0">
+    <h2>Built for children, with care.</h2>
+    <div class="promises">
+      <div><i data-icon="clipboard"></i><b>A screening aid, never a diagnosis</b><span>When signs keep showing, Learnora suggests next steps and a specialist. It never labels a child.</span></div>
+      <div><i data-icon="message"></i><b>No chatbot for children</b><span>The AI listens and checks each try. It never chats with children.</span></div>
+      <div><i data-icon="lock"></i><b>Recordings are deleted</b><span>Voice recordings are scored, then deleted. Only the results are kept.</span></div>
+      <div><i data-icon="users"></i><b>Parents decide</b><span>Nothing is recorded or checked until a parent gives consent.</span></div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="wrap sec" id="pricing" style="padding-top:0">
+    <h2>Simple pricing. Start free.</h2>
+    <p class="intro">Schools pay per student each month, and less per student as they grow. Families can use Learnora on their own.</p>
+    <div class="price-wrap">
+      <div>
+        <h3>For schools</h3>
+        <ul class="plist">
+          <li><span class="n">Playbook</span><span class="d">Up to 100 students</span><span class="p">৳500<small>per student a month</small></span></li>
+          <li><span class="n">Playbook+ <span class="chip chip-brand">Most popular</span></span><span class="d">Up to 300 students</span><span class="p">৳450<small>per student a month</small></span></li>
+          <li><span class="n">Playbook Ultra</span><span class="d">Up to 800 students</span><span class="p">৳400<small>per student a month</small></span></li>
+          <li><span class="n">Enterprise</span><span class="d">800+ students and school groups</span><span class="p">Custom<small>talk to us</small></span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>For families and learning centres</h3>
+        <ul class="plist">
+          <li><span class="n">Free</span><span class="d">30 credits a month and a full reading check every 3 months</span><span class="p">৳0<small>forever</small></span></li>
+          <li><span class="n">Parent plan</span><span class="d">Or ৳7,990 a year. Add a brother or sister for ৳399 a month</span><span class="p">৳799<small>a month</small></span></li>
+          <li><span class="n">Centre plan</span><span class="d">30 learners included, then ৳500 per extra learner</span><span class="p">৳15,000<small>a month</small></span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="price-note">Every school plan includes all four skills, the Term check and parent reports. Founding schools get 40% off their first year. <a class="textlink" href="screens/09-plans.html">Compare all plans</a></p>
+  </section>
+
+  <!-- Demo -->
+  <div class="demo" id="demo">
+    <section class="wrap sec">
+      <h2>Try Learnora.</h2>
+      <p class="intro">Step into the app as a teacher, a child or a parent. The demo uses a sample class, Grade 2B at Sunflower School, Mirpur.</p>
+      <div class="roles">
+        <a class="role" href="screens/01-create-classroom.html">
+          <span class="tile lg wash-brand"><i data-icon="users"></i></span>
+          <b>I’m a teacher</b>
+          <span>Set up a class, assign a lesson and see how every child is doing.</span>
+          <span class="go">Start as Ms Nusrat</span>
+        </a>
+        <a class="role" href="screens/04-child-home.html">
+          <span class="tile lg wash-companion"><i data-icon="star"></i></span>
+          <b>I’m a child</b>
+          <span>Open today’s lesson and practise reading, writing, listening and speaking.</span>
+          <span class="go">Start as Ayaan</span>
+        </a>
+        <a class="role" href="screens/08-parent-portal.html">
+          <span class="tile lg wash-watch"><i data-icon="home"></i></span>
+          <b>I’m a parent</b>
+          <span>Read this week’s report and find a five-minute activity for home.</span>
+          <span class="go">Start as Ayaan’s parent</span>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="wrap footer">
+  <a class="logo" href="./"><span class="mark"></span>Learnora</a>
+  <span>Built by Team LEXIC for Aethermind 2026.</span>
+  <nav aria-label="Footer">
+    <a href="#pricing">Pricing</a>
+    <a href="#demo">Demo</a>
+    <a href="https://github.com/Nafiz-kodar/Aethermind-Hackathon">GitHub</a>
+  </nav>
+</footer>
+
 <script src="js/app.js"></script>
-<script>
-(function () {
-  var g = document.getElementById('grid');
-  g.innerHTML = window.SCREENS.map(function (s) {
-    return '<a class="shot" href="screens/' + s[1] + '"><div class="thumb"><iframe loading="lazy" tabindex="-1" src="screens/' + s[1] + '?embed"></iframe></div>' +
-      '<div class="m"><span class="t-heading-s">' + s[0] + ' · ' + s[2] + '</span><span class="t-body-s c-3">' + DEV[s[0]] + '</span></div></a>';
-  }).join('');
-  function scale() { document.querySelectorAll('.thumb').forEach(function (t) { t.firstChild.style.transform = 'scale(' + (t.clientWidth / 1472) + ')'; }); }
-  scale(); window.addEventListener('resize', scale);
-})();
-</script>
+<script src="js/landing.js"></script>
 </body>
 </html>
