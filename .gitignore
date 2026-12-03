@@ -4,3 +4,6 @@ node_modules/
 .netlify/
 *.pdf
 ~$*
+
+# Private team notes, pitch deck, scripts, research: NEVER commit (public repo)
+private/
