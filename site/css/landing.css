@@ -82,7 +82,15 @@ body.lp { background: var(--color-bg-canvas); color: var(--color-text-primary); 
 .tab .ds { font: 400 15px/1.55 var(--font-ui); color: var(--color-text-secondary); display: none; }
 .tab[aria-selected="true"] { background: var(--color-bg-surface); box-shadow: var(--shadow-card); }
 .tab[aria-selected="true"] .ds { display: block; }
-.tab:hover:not([aria-selected="true"]) { background: rgba(255,255,255,.55); }
+.tab { transition: background .15s, color .15s; }
+.tab-read   { --sk-wash: var(--sky-50);    --sk-ink: var(--sky-600); }
+.tab-write  { --sk-wash: var(--mint-100);  --sk-ink: var(--mint-600); }
+.tab-listen { --sk-wash: var(--indigo-50); --sk-ink: var(--indigo-700); }
+.tab-speak  { --sk-wash: var(--sun-50);    --sk-ink: var(--sun-700); }
+.tab-g1     { --sk-wash: var(--mint-100);  --sk-ink: var(--mint-600); }
+.tab:hover:not([aria-selected="true"]) { background: var(--sk-wash); }
+.tab:hover:not([aria-selected="true"]) .nm { color: var(--sk-ink); }
+.tab:hover:not([aria-selected="true"]) .tile { background: #fff; }
 .preview { position: sticky; top: 24px; }
 .preview .screen { display: block; position: relative; height: 470px; border-radius: 28px; background: var(--paper-100); overflow: hidden; }
 .preview iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }
