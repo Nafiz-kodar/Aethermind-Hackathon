@@ -227,28 +227,92 @@
 
   <!-- Pricing -->
   <section class="wrap sec" id="pricing" style="padding-top:0">
-    <h2>Simple pricing. Start free.</h2>
-    <p class="intro">Schools pay per student each month, and less per student as they grow. Families can use Learnora on their own.</p>
-    <div class="price-wrap">
+    <div class="price-head">
       <div>
-        <h3>For schools</h3>
-        <ul class="plist">
-          <li><span class="n">Playbook</span><span class="d">Up to 100 students</span><span class="p">৳500<small>per student a month</small></span></li>
-          <li><span class="n">Playbook+ <span class="chip chip-brand">Most popular</span></span><span class="d">Up to 300 students</span><span class="p">৳450<small>per student a month</small></span></li>
-          <li><span class="n">Playbook Ultra</span><span class="d">Up to 800 students</span><span class="p">৳400<small>per student a month</small></span></li>
-          <li><span class="n">Enterprise</span><span class="d">800+ students and school groups</span><span class="p">Custom<small>talk to us</small></span></li>
-        </ul>
+        <h2>Simple pricing. Start free.</h2>
+        <p class="intro">Schools pay per student each month, and less per student as they grow. Families can start free.</p>
       </div>
-      <div>
-        <h3>For families and learning centres</h3>
-        <ul class="plist">
-          <li><span class="n">Free</span><span class="d">30 credits a month and a full reading check every 3 months</span><span class="p">৳0<small>forever</small></span></li>
-          <li><span class="n">Parent plan</span><span class="d">Or ৳7,990 a year. Add a brother or sister for ৳399 a month</span><span class="p">৳799<small>a month</small></span></li>
-          <li><span class="n">Centre plan</span><span class="d">30 learners included, then ৳500 per extra learner</span><span class="p">৳15,000<small>a month</small></span></li>
-        </ul>
+      <div class="seg" role="tablist" aria-label="Who is it for">
+        <button type="button" role="tab" aria-selected="true" aria-controls="plans-schools" id="seg-schools">Schools</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="plans-families" id="seg-families" tabindex="-1">Families &amp; centres</button>
       </div>
     </div>
-    <p class="price-note">Every school plan includes all four skills, the Term check and parent reports. Founding schools get 40% off their first year. <a class="textlink" href="screens/09-plans.html">Compare all plans</a></p>
+
+    <div class="plans" id="plans-schools" role="tabpanel" aria-labelledby="seg-schools">
+      <div class="plan-grid">
+        <div class="plan">
+          <span class="pn">Playbook</span>
+          <span class="pf">For up to 100 students</span>
+          <span class="pp">৳500<small>per student<br>a month</small></span>
+          <span class="pe">100 students: ৳50,000 a month</span>
+          <a class="btn btn-secondary" href="screens/01-create-classroom.html">Choose Playbook</a>
+        </div>
+        <div class="plan hl">
+          <span class="badge">Most popular</span>
+          <span class="pn">Playbook+</span>
+          <span class="pf">For up to 300 students</span>
+          <span class="pp">৳450<small>per student<br>a month</small></span>
+          <span class="pe">200 students: ৳90,000 a month</span>
+          <a class="btn btn-primary" href="screens/01-create-classroom.html">Choose Playbook+</a>
+        </div>
+        <div class="plan">
+          <span class="pn">Playbook Ultra</span>
+          <span class="pf">For up to 800 students</span>
+          <span class="pp">৳400<small>per student<br>a month</small></span>
+          <span class="pe">500 students: ৳2,00,000 a month</span>
+          <a class="btn btn-secondary" href="screens/01-create-classroom.html">Choose Ultra</a>
+        </div>
+      </div>
+      <ul class="incl">
+        <li><i data-icon="check"></i>All four skills for every student</li>
+        <li><i data-icon="check"></i>Term check for signs of dyslexia</li>
+        <li><i data-icon="check"></i>Weekly parent reports in English or বাংলা</li>
+        <li><i data-icon="check"></i>Founding schools get 40% off the first year</li>
+      </ul>
+      <div class="ent">
+        <div><b>More than 800 students, or a group of schools?</b><span>We’ll price it by number of students and campuses.</span></div>
+        <a class="textlink" href="screens/09-plans.html">See Enterprise</a>
+      </div>
+    </div>
+
+    <div class="plans" id="plans-families" role="tabpanel" aria-labelledby="seg-families" hidden>
+      <div class="plan-grid">
+        <div class="plan">
+          <span class="pn">Free</span>
+          <span class="pf">For any family</span>
+          <span class="pp">৳0<small>forever</small></span>
+          <ul class="pl">
+            <li><i data-icon="check"></i>30 lesson credits a month</li>
+            <li><i data-icon="check"></i>A full reading check every 3 months</li>
+            <li><i data-icon="check"></i>Results and referrals are never behind a paywall</li>
+          </ul>
+          <a class="btn btn-secondary" href="screens/08-parent-portal.html">Start free</a>
+        </div>
+        <div class="plan hl">
+          <span class="badge">For families</span>
+          <span class="pn">Parent plan</span>
+          <span class="pf">For one child at home</span>
+          <span class="pp">৳799<small>a month</small></span>
+          <ul class="pl">
+            <li><i data-icon="check"></i>All four skills, practised at home</li>
+            <li><i data-icon="check"></i>Weekly report in English or বাংলা</li>
+            <li><i data-icon="check"></i>Or ৳7,990 a year. Add a brother or sister for ৳399 a month</li>
+          </ul>
+          <a class="btn btn-primary" href="screens/08-parent-portal.html">Choose Parent plan</a>
+        </div>
+        <div class="plan">
+          <span class="pn">Centre plan</span>
+          <span class="pf">For learning, coaching and therapy centres</span>
+          <span class="pp">৳15,000<small>a month</small></span>
+          <ul class="pl">
+            <li><i data-icon="check"></i>30 learners included</li>
+            <li><i data-icon="check"></i>৳500 a month for each extra learner</li>
+            <li><i data-icon="check"></i>50 learners: ৳25,000 a month</li>
+          </ul>
+          <a class="btn btn-secondary" href="screens/01-create-classroom.html">Choose Centre plan</a>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- Demo -->

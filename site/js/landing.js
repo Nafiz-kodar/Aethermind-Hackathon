@@ -95,6 +95,27 @@
     });
   });
 
+  /* ---------- Pricing: schools or families ---------- */
+  var segs = Array.prototype.slice.call(document.querySelectorAll('.seg [role="tab"]'));
+  function pick(btn, focus) {
+    segs.forEach(function (b) {
+      var on = b === btn;
+      b.setAttribute('aria-selected', on);
+      b.tabIndex = on ? 0 : -1;
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) btn.focus();
+  }
+  segs.forEach(function (b, i) {
+    b.addEventListener('click', function () { pick(b); });
+    b.addEventListener('keydown', function (e) {
+      var n = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (n === undefined) return;
+      e.preventDefault();
+      pick(segs[(i + n + segs.length) % segs.length], true);
+    });
+  });
+
   /* ---------- Parent report: English or Bangla ---------- */
   var langBtns = document.querySelectorAll('[data-lang]');
   langBtns.forEach(function (b) {
