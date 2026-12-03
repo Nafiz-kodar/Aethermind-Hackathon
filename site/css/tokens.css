@@ -1,0 +1,53 @@
+/* Learnora design tokens — "Calm Clarity" (light). Mirrors the Figma variables 1:1. */
+:root {
+  /* Primitives */
+  --paper-50: #F8F7F3;  --paper-100: #EFEDE6;  --white: #FFFFFF;
+  --ink-900: #1F3047;   --ink-700: #4A5B70;    --ink-500: #7B8898;  --ink-300: #B7C0CB;
+  --line-200: #E2E6EC;
+  --sky-50: #EAF3FB;    --sky-100: #D3E7F7;    --sky-500: #3D8FD1;  --sky-600: #2D74B0;
+  --leaf-50: #E7F4EA;   --leaf-500: #3FA36B;   --leaf-700: #2B7A4E;
+  --sun-50: #FFF5DB;    --sun-400: #F5B83D;    --sun-700: #A86E00;
+  --coral-50: #FDECE8;  --coral-500: #E0705A;  --coral-700: #B4472F;
+  --indigo-50: #EEEEFC; --indigo-500: #6A6FD6; --indigo-700: #4A4FB0;
+  --mint-100: #D9F3EC;  --mint-400: #8FD3C1;   --mint-600: #4FAE96;
+
+  /* Semantic colour */
+  --color-bg-canvas: var(--paper-50);
+  --color-bg-surface: var(--white);
+  --color-bg-subtle: var(--paper-100);
+  --color-bg-brand-wash: var(--sky-50);
+  --color-text-primary: var(--ink-900);
+  --color-text-secondary: var(--ink-700);
+  --color-text-tertiary: var(--ink-500);
+  --color-text-on-brand: var(--white);
+  --color-text-brand: var(--sky-600);
+  --color-border-default: var(--line-200);
+  --color-border-strong: var(--ink-300);
+  --color-brand-primary: var(--sky-500);
+  --color-brand-primary-strong: var(--sky-600);
+  --color-brand-primary-soft: var(--sky-100);
+  --color-status-good: var(--leaf-500);   --color-status-good-text: var(--leaf-700);   --color-status-good-wash: var(--leaf-50);
+  --color-status-watch: var(--sun-400);   --color-status-watch-text: var(--sun-700);   --color-status-watch-wash: var(--sun-50);
+  --color-status-refer: var(--coral-500); --color-status-refer-text: var(--coral-700); --color-status-refer-wash: var(--coral-50);
+  --color-status-esl: var(--indigo-500);  --color-status-esl-text: var(--indigo-700);  --color-status-esl-wash: var(--indigo-50);
+  --color-accent-star: var(--sun-400);
+  --color-accent-companion: var(--mint-400);
+  --color-accent-companion-strong: var(--mint-600);
+  --color-accent-companion-wash: var(--mint-100);
+
+  /* Spacing + radius */
+  --spacing-2xs: 4px; --spacing-xs: 8px; --spacing-sm: 12px; --spacing-md: 16px;
+  --spacing-lg: 24px; --spacing-xl: 32px; --spacing-2xl: 48px;
+  --radius-sm: 12px; --radius-md: 18px; --radius-lg: 24px; --radius-full: 999px;
+
+  /* Type families */
+  --font-display: 'Fredoka', 'Lexend', system-ui, sans-serif;
+  --font-ui: 'Lexend', system-ui, -apple-system, sans-serif;
+  --font-read: 'Andika', 'Lexend', system-ui, sans-serif;
+  --font-bn: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+
+  /* Effects */
+  --shadow-card: 0 1px 2px rgba(30,48,71,.05), 0 8px 22px rgba(30,48,71,.07);
+  --shadow-lift: 0 2px 5px rgba(30,48,71,.07), 0 18px 42px rgba(30,48,71,.12);
+  --glow-companion: 0 0 32px 6px rgba(79,174,150,.30);
+}

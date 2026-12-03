@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>09 Plans · Learnora mockup</title>
+<link rel="icon" type="image/svg+xml" href="../assets/companion-happy.svg">
+<link rel="stylesheet" href="../css/app.css">
+<style>
+  .tiers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .tier { gap: 6px; padding: 18px 20px; }
+  .tier.cur { box-shadow: var(--shadow-card), inset 0 0 0 2px var(--color-brand-primary); }
+  .price { font: 600 26px/1.15 var(--font-display); }
+  .price small { font: 400 13px/1 var(--font-ui); color: var(--color-text-tertiary); }
+  .sub { font: 400 13px/1.45 var(--font-ui); color: var(--color-text-tertiary); }
+  .home { display: grid; grid-template-columns: 1.15fr 1fr 1fr 1fr; gap: 14px; }
+  .home .card { gap: 6px; padding: 18px 20px; }
+  .cmeter { height: 8px; border-radius: 999px; background: var(--color-bg-subtle); overflow: hidden; } .cmeter div { height: 100%; background: var(--color-accent-companion-strong); border-radius: 999px; }
+  .tabs { display: flex; gap: 4px; padding: 4px; background: var(--color-bg-subtle); border-radius: var(--radius-full); }
+  .tabs span { padding: 6px 14px; border-radius: var(--radius-full); font: 500 14px/1.4 var(--font-ui); color: var(--color-text-secondary); }
+  .tabs span.on { background: var(--color-bg-surface); color: var(--color-text-primary); box-shadow: var(--shadow-card); }
+  .cost { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; font: 400 13px/1.45 var(--font-ui); color: var(--color-text-secondary); }
+  .cost b { font-weight: 600; color: var(--color-text-primary); text-align: right; }
+  .levers { display: flex; gap: 10px; flex-wrap: wrap; }
+  .levers span { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: var(--radius-full); background: var(--color-bg-surface); box-shadow: inset 0 0 0 1px var(--color-border-default); font: 400 13px/1.3 var(--font-ui); color: var(--color-text-secondary); }
+  .levers b { color: var(--color-text-primary); font-weight: 600; }
+</style>
+</head>
+<body data-screen="09">
+<main class="stage-main"><div class="fit"><div class="device desktop"><div class="app-teacher">
+  <aside class="sidebar" data-active="Plan"></aside>
+  <section class="main" style="gap:14px;padding-top:32px">
+    <div class="page-head">
+      <div class="grow">
+        <div class="crumb">Plan &nbsp;/&nbsp; Sunflower School</div>
+        <h1 class="t-display-l">Plans</h1>
+        <p class="t-body-m c-2">Schools pay per student, and less per student as they grow. Families can start free.</p>
+      </div>
+      <div class="tabs"><span class="on">Monthly</span><span>Per term · 5% off</span><span>Yearly · 2 months free</span></div>
+    </div>
+
+    <div class="row between"><h2 class="t-heading-s">For schools</h2><span class="sub">List price for mid-fee schools (tuition ৳7,000–15,000 a month)</span></div>
+    <div class="tiers">
+      <div class="card tier">
+        <span class="t-heading-m">Playbook</span>
+        <span class="chip" style="align-self:flex-start">Up to 100 students</span>
+        <span class="price">৳500 <small>/ student / month</small></span>
+        <span class="sub">100 students = ৳50,000 a month</span>
+      </div>
+      <div class="card tier cur">
+        <div class="row between"><span class="t-heading-m">Playbook+</span><span class="chip chip-brand">Your plan</span></div>
+        <span class="chip" style="align-self:flex-start">Up to 300 students</span>
+        <span class="price">৳450 <small>/ student / month</small></span>
+        <span class="sub">212 students = ৳95,400 a month</span>
+        <div class="col gap-2xs" style="margin-top:4px"><div class="row between sub"><span>Students</span><span class="t-label-m" style="color:var(--color-text-primary)">212 of 300</span></div><div class="cmeter"><div style="width:71%;background:var(--color-brand-primary)"></div></div></div>
+      </div>
+      <div class="card tier">
+        <span class="t-heading-m">Playbook Ultra</span>
+        <span class="chip" style="align-self:flex-start">Up to 800 students</span>
+        <span class="price">৳400 <small>/ student / month</small></span>
+        <span class="sub">500 students = ৳2,00,000 a month</span>
+      </div>
+      <div class="card tier">
+        <span class="t-heading-m">Enterprise</span>
+        <span class="chip" style="align-self:flex-start">800+ · school groups</span>
+        <span class="price">Custom</span>
+        <span class="sub">Quote by number of students and campuses</span>
+      </div>
+    </div>
+    <div class="levers">
+      <span>Every plan: <b>all four skills, Term check, parent reports</b></span>
+      <span>Affordable schools <b>30% less</b> · premium <b>50% more</b></span>
+      <span>Founding schools: <b>40% off</b> year 1</span>
+      <span>Setup &amp; training: <b>৳20,000–50,000</b> once</span>
+    </div>
+
+    <div class="row between" style="margin-top:6px"><h2 class="t-heading-s">For learning centres and families</h2><span class="sub">A parent account owns a home plan</span></div>
+    <div class="home">
+      <div class="card">
+        <span class="t-heading-s">Centre plan</span>
+        <span class="price" style="font-size:22px">৳15,000 <small>/ month</small></span>
+        <span class="sub">Learning, coaching and therapy centres. Includes 30 learners, then ৳500 per extra learner a month.</span>
+        <span class="sub">e.g. 50 learners = ৳25,000 a month</span>
+      </div>
+      <div class="card" style="box-shadow:var(--shadow-card), inset 0 0 0 2px var(--color-accent-companion)">
+        <div class="row between"><span class="t-heading-s">Free</span><span class="chip chip-companion">৳0</span></div>
+        <div class="col gap-2xs"><div class="row between sub"><span>Credits this month</span><span class="t-label-m" style="color:var(--color-text-primary)">18 of 30</span></div><div class="cmeter"><div style="width:60%"></div></div></div>
+        <div class="cost"><span>Reading or listening set</span><b>1</b><span>Writing set</span><b>1</b><span>Read aloud or speaking</span><b>3</b></div>
+      </div>
+      <div class="card">
+        <span class="t-heading-s">Parent plan</span>
+        <span class="price" style="font-size:22px">৳799 <small>/ month</small></span>
+        <span class="sub">or ৳7,990 a year · brother or sister +৳399 a month</span>
+        <span class="btn btn-primary" style="margin-top:auto;height:38px">Upgrade</span>
+      </div>
+      <div class="card" style="background:var(--color-status-good-wash);box-shadow:none">
+        <div class="row gap-xs"><span class="c-good"><i data-icon="check"></i></span><span class="t-heading-s">Always free</span></div>
+        <p class="t-body-s c-2">A full reading check every 3 months, outside credits.</p>
+        <p class="t-body-s c-2">The result and any specialist referral are never behind a paywall.</p>
+      </div>
+    </div>
+    <span class="proto-note">Prototype · prices from D-S25 (2026-12-03), still hypotheses to test in interviews</span>
+  </section>
+</div></div></div></main>
+<script src="../js/app.js"></script>
+</body>
+</html>

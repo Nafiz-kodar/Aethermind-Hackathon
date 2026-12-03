@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>08 Parent portal · Learnora mockup</title>
+<link rel="icon" type="image/svg+xml" href="../assets/companion-happy.svg">
+<link rel="stylesheet" href="../css/app.css">
+<style>
+  .pcard { background: var(--color-bg-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-card); padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .mini-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .mini-stats div { background: var(--color-bg-canvas); border-radius: var(--radius-sm); padding: 10px; display: flex; flex-direction: column; gap: 2px; }
+  .mini-stats b { font: 600 22px/1.2 var(--font-display); }
+  .pmeter { display: grid; grid-template-columns: 1fr 92px 74px; align-items: center; gap: 10px; }
+  .pmeter .track { height: 8px; border-radius: 99px; background: var(--color-bg-subtle); overflow: hidden; }
+  .pmeter .bar { height: 100%; border-radius: 99px; }
+  .bn, .bn * { font-family: var(--font-bn); }
+  .steps { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none; }
+  .steps li { display: flex; gap: 10px; align-items: flex-start; }
+  .steps .num { width: 24px; height: 24px; border-radius: 50%; background: var(--color-bg-brand-wash); color: var(--color-text-brand); display: grid; place-items: center; font: 600 13px/1 var(--font-bn); flex: none; margin-top: 2px; }
+  .phone-col { display: flex; flex-direction: column; align-items: center; }
+</style>
+</head>
+<body data-screen="08">
+<main class="stage-main"><div class="fit">
+
+  <!-- 08a Weekly report (English) -->
+  <div class="phone-col">
+  <div class="device phone"><div class="app-phone">
+    <div class="phone-status"><span>9:41</span><span>●●● ▮</span></div>
+    <div class="phone-scroll">
+      <div class="phone-head"><span class="mark" style="width:26px;height:26px;border-radius:50%;background:var(--color-accent-companion)"></span><span style="font:600 20px/1 var(--font-display)">Learnora</span>
+        <div class="lang"><span class="on">EN</span><span class="bn">বাংলা</span></div></div>
+      <div class="col gap-2xs">
+        <h1 class="t-display-l" style="font-size:28px">Ayaan’s week</h1>
+        <span class="t-body-s c-3">8 – 14 June · Grade 2B English</span>
+      </div>
+      <div class="pcard">
+        <div class="mini-stats">
+          <div><b>5/5</b><span class="t-body-s c-2">Lessons</span></div>
+          <div><b>48m</b><span class="t-body-s c-2">Practice</span></div>
+          <div><b style="color:var(--sun-700)">+12</b><span class="t-body-s c-2">Stars</span></div>
+        </div>
+      </div>
+      <div class="pcard">
+        <span class="t-heading-s">Four skills this week</span>
+        <div class="pmeter"><span class="t-body-s">Listening</span><div class="track"><div class="bar good" style="width:86%"></div></div><span class="t-label-s c-good">Strong</span></div>
+        <div class="pmeter"><span class="t-body-s">Speaking</span><div class="track"><div class="bar good" style="width:78%"></div></div><span class="t-label-s c-good">Strong ↑</span></div>
+        <div class="pmeter"><span class="t-body-s">Reading</span><div class="track"><div class="bar watch" style="width:55%"></div></div><span class="t-label-s c-watch">Growing ↑</span></div>
+        <div class="pmeter"><span class="t-body-s">Writing</span><div class="track"><div class="bar watch" style="width:48%"></div></div><span class="t-label-s c-watch">Growing</span></div>
+        <div class="pmeter"><span class="t-body-s c-2" style="padding-left:12px">b and d</span><div class="track"><div class="bar refer" style="width:34%"></div></div><span class="t-label-s c-refer">Practising</span></div>
+      </div>
+      <div class="pcard" style="flex-direction:row;gap:12px;align-items:flex-start">
+        <div class="avatar">NS</div>
+        <div class="col gap-2xs"><span class="t-label-m">Ms Nusrat</span><p class="t-body-s c-2">Ayaan read the rainy-day story on Thursday, then told Rana’s day in order: first, next, then. Lovely progress!</p></div>
+      </div>
+      <div class="pcard wash-companion" style="color:var(--color-text-primary);box-shadow:none">
+        <span class="t-label-m">Try at home · 5 min</span>
+        <p class="t-body-s c-2">Rain-word hunt: find things with the <b>ee</b> sound at home or outside (tree, green, sheep, three).</p>
+      </div>
+    </div>
+    <nav class="tabbar">
+      <div class="on"><i data-icon="chart"></i>Report</div><div><i data-icon="book"></i>Lessons</div><div><i data-icon="message"></i>Messages</div><div><i data-icon="settings"></i>Settings</div>
+    </nav>
+  </div></div>
+  <p class="caption">08a · Weekly report (English)</p>
+  </div>
+
+  <!-- 08b Screening result (Bangla) -->
+  <div class="phone-col">
+  <div class="device phone"><div class="app-phone">
+    <div class="phone-status"><span>9:41</span><span>●●● ▮</span></div>
+    <div class="phone-scroll">
+      <div class="phone-head"><span class="mark" style="width:26px;height:26px;border-radius:50%;background:var(--color-accent-companion)"></span><span style="font:600 20px/1 var(--font-display)">Learnora</span>
+        <div class="lang"><span>EN</span><span class="bn on">বাংলা</span></div></div>
+      <div class="col gap-2xs bn">
+        <h1 class="t-bn-heading" style="font-size:26px">আয়ানের পড়ার যাচাই</h1>
+        <span class="t-bn-body c-3" style="font-size:14px">টার্ম চেক · ২৪ নভেম্বর</span>
+      </div>
+      <div class="pcard bn">
+        <div class="row between"><span class="band band-watch" style="font-family:var(--font-bn)">নজরে রাখুন</span><span class="t-label-s c-3" style="font-family:var(--font-ui)">Watch</span></div>
+        <p class="t-bn-body">আয়ান শব্দের ধ্বনিগুলো জুড়ে পড়তে (blending) এখনও সময় নিচ্ছে, আর মাঝে মাঝে b ও d উল্টে লেখে। এই বয়সে অনেক শিশুরই এমন হয়।</p>
+        <p class="t-bn-body c-2">৬ সপ্তাহ নির্দিষ্ট অনুশীলনের পর আমরা আবার যাচাই করব।</p>
+        <div class="row wrap gap-xs"><span class="t-bn-body" style="font-weight:600">ভালো করছে:</span><span class="chip chip-companion">শুনে বোঝা</span><span class="chip chip-companion">অক্ষরের ধ্বনি</span></div>
+      </div>
+      <div class="pcard bn">
+        <span class="t-bn-heading" style="font-size:17px">এখন যা করবেন</span>
+        <ul class="steps t-bn-body">
+          <li><span class="num">১</span>প্রতিদিন ১০ মিনিট “My practice” খেলা</li>
+          <li><span class="num">২</span>বাড়িতে ধ্বনি দিয়ে “I spy” খেলুন (৫ মিনিট)</li>
+          <li><span class="num">৩</span>পুনরায় যাচাই: ১০ জানুয়ারি</li>
+        </ul>
+        <span class="btn btn-secondary" style="font-family:var(--font-bn);align-self:flex-start"><i data-icon="message"></i>শিক্ষকের সাথে কথা বলুন</span>
+      </div>
+      <div class="row gap-xs" style="padding:10px 12px;background:var(--color-bg-subtle);border-radius:var(--radius-sm)">
+        <span class="c-3"><i data-icon="alert"></i></span>
+        <p class="t-body-s c-2"><span class="bn">এটি স্ক্রিনিং সহায়িকা, রোগ নির্ণয় নয়।</span><br>Screening aid, not a diagnosis.</p>
+      </div>
+    </div>
+    <nav class="tabbar">
+      <div class="on"><i data-icon="chart"></i>Report</div><div><i data-icon="book"></i>Lessons</div><div><i data-icon="message"></i>Messages</div><div><i data-icon="settings"></i>Settings</div>
+    </nav>
+  </div></div>
+  <p class="caption">08b · Screening result (Bangla)</p>
+  </div>
+
+  <div class="col gap-md" style="width:340px;padding-top:40px">
+    <span class="t-heading-m">Parent portal</span>
+    <p class="t-body-m c-2">Linked to the child with the parent code from the teacher. Free for parents at schools on a Playbook plan.</p>
+    <p class="t-body-m c-2">Every report covers the four language skills, in English and Bangla. The Term check result always comes with calm next steps, never just a label.</p>
+    <span class="proto-note">Prototype · simulated results</span>
+  </div>
+</div></main>
+<script src="../js/app.js"></script>
+</body>
+</html>

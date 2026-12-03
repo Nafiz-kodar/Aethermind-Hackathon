@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05e Grade 1 sound game · Learnora mockup</title>
+<link rel="icon" type="image/svg+xml" href="../assets/companion-happy.svg">
+<link rel="stylesheet" href="../css/app.css">
+<style>
+  .pics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; width: 100%; }
+  .pic { background: var(--color-bg-surface); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); padding: 18px 12px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .pic.ok { box-shadow: var(--shadow-card), inset 0 0 0 3px var(--color-status-good); background: var(--color-status-good-wash); }
+  .pic > svg { width: 200px; height: 146px; }
+  .trace { background: var(--color-bg-surface); border-radius: var(--radius-lg); box-shadow: var(--shadow-card), inset 0 0 0 2px var(--color-accent-companion); padding: 18px 22px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .cue { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: var(--radius-md); background: var(--color-accent-companion-wash); width: 100%; }
+</style>
+</head>
+<body data-screen="05e">
+<main class="stage-main"><div class="fit"><div class="device tablet"><div class="app-child">
+  <header class="child-top" style="gap:20px;height:96px">
+    <span class="icon-btn"><i data-icon="close"></i></span>
+    <div class="avatar lg">M</div>
+    <span class="strand s-read" style="font-size:14px;padding:6px 14px"><i data-icon="book"></i>Sounds</span>
+    <div class="progress"><span class="done"></span><span class="now"></span><span></span></div>
+    <span class="t-label-m c-2">2 of 3</span>
+    <span class="star-pill"><i data-icon="star"></i>9</span>
+  </header>
+
+  <div class="row gap-xl" style="padding:0 40px 72px;flex:1;align-items:center">
+    <!-- Sound game -->
+    <div class="col gap-md grow" style="align-items:center">
+      <div class="row gap-md">
+        <span class="icon-btn brand"><i data-icon="speaker"></i></span>
+        <span class="t-read-l">Which one starts with <b class="c-brand">sh</b>?</span>
+        <span class="btn btn-ghost"><i data-icon="play"></i>Watch how</span>
+      </div>
+      <div class="pics">
+        <div class="pic ok">
+          <svg viewBox="0 0 150 110" aria-hidden="true"><path d="M14 70h122l-16 24H30z" fill="#3D8FD1"/><rect x="72" y="16" width="5" height="54" fill="#7B8898"/><path d="M77 20l36 42H77z" fill="#fff" stroke="#B7C0CB" stroke-width="2"/><path d="M0 100q19-7 37 0t38 0 37 0 38 0v10H0z" fill="#D3E7F7"/></svg>
+          <span class="row gap-xs t-read-m c-good"><i data-icon="check"></i>ship</span>
+        </div>
+        <div class="pic">
+          <svg viewBox="0 0 150 110" aria-hidden="true"><rect x="58" y="14" width="8" height="46" rx="3" fill="#F5B83D" transform="rotate(-10 62 37)"/><rect x="70" y="10" width="8" height="50" rx="3" fill="#F5B83D"/><rect x="82" y="14" width="8" height="46" rx="3" fill="#F5B83D" transform="rotate(10 86 37)"/><path d="M48 50h56l-10 50H58z" fill="#E0705A"/><path d="M56 62h40" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+          <span class="t-read-m c-3">&nbsp;</span>
+        </div>
+        <div class="pic">
+          <svg viewBox="0 0 150 110" aria-hidden="true"><ellipse cx="75" cy="72" rx="34" ry="28" fill="#F5B83D"/><circle cx="82" cy="40" r="20" fill="#F5B83D"/><circle cx="88" cy="36" r="3.5" fill="#1F3047"/><path d="M101 42l12 4-12 4z" fill="#E0705A"/><path d="M62 98v8M84 98v8" stroke="#E0705A" stroke-width="4" stroke-linecap="round"/><path d="M50 70q12 10 26 2" stroke="#A86E00" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+          <span class="t-read-m c-3">&nbsp;</span>
+        </div>
+      </div>
+      <div class="row gap-md" style="margin-top:6px">
+        <img class="companion sm" src="../assets/companion-cheer.svg" alt="">
+        <div class="bubble"><p class="t-read-m">Yes! <b class="c-brand">sh</b> … ship!</p></div>
+      </div>
+    </div>
+
+    <!-- Trace it, say it -->
+    <div class="col gap-md" style="width:380px">
+      <div class="trace">
+        <span class="t-read-m">Trace it. Say it.</span>
+        <svg width="340" height="227" viewBox="0 0 300 200" aria-hidden="true">
+          <line x1="10" y1="170" x2="290" y2="170" stroke="#B7C0CB" stroke-width="3" stroke-linecap="round"/>
+          <line x1="10" y1="90" x2="290" y2="90" stroke="#E2E6EC" stroke-width="2" stroke-dasharray="6 8"/>
+          <!-- s: done (solid) -->
+          <path d="M118 102c-6-10-40-12-44 4-4 16 44 14 44 34 0 18-38 20-48 6" fill="none" stroke="#3D8FD1" stroke-width="12" stroke-linecap="round"/>
+          <!-- h: dotted guide + partial stroke -->
+          <path d="M160 30v140M160 120c8-26 56-30 56 4v46" fill="none" stroke="#B7C0CB" stroke-width="12" stroke-linecap="round" stroke-dasharray="2 16"/>
+          <path d="M160 30v92" fill="none" stroke="#4FAE96" stroke-width="12" stroke-linecap="round"/>
+          <circle cx="160" cy="122" r="11" fill="#4FAE96" stroke="#fff" stroke-width="4"/>
+          <path d="M172 112l12-10" stroke="#1F3047" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+          <defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#1F3047"/></marker></defs>
+        </svg>
+        <div class="cue">
+          <span class="tile wash-companion" style="width:44px;height:44px"><i data-icon="hand"></i></span>
+          <span class="t-read-m" style="font-size:20px">Finger on your lips: <b>shhh</b></span>
+        </div>
+      </div>
+      <div class="card" style="gap:8px;padding:16px 18px">
+        <span class="t-label-m">Up next</span>
+        <div class="row gap-sm"><span class="strand s-listen"><i data-icon="headphones"></i>Listen</span><span class="t-body-m c-2">ship or chip?</span></div>
+      </div>
+    </div>
+  </div>
+  <span class="proto-note">Prototype · Grade 1A · Unit 5 “Forest and zoo”, lesson 3 · simulated</span>
+</div></div></div></main>
+<script src="../js/app.js"></script>
+</body>
+</html>

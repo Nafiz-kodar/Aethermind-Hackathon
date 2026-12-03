@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05d Speak · Learnora mockup</title>
+<link rel="icon" type="image/svg+xml" href="../assets/companion-happy.svg">
+<link rel="stylesheet" href="../css/app.css">
+<style>
+  .wave { display: flex; align-items: center; gap: 5px; height: 64px; }
+  .wave span { width: 6px; border-radius: 3px; background: var(--color-status-watch); }
+  .fb { display: flex; align-items: flex-start; gap: 12px; }
+  .fb .ico { width: 24px; height: 24px; margin-top: 4px; }
+</style>
+</head>
+<body data-screen="05d">
+<main class="stage-main"><div class="fit"><div class="device tablet"><div class="app-child">
+  <header class="child-top" style="gap:24px;height:96px">
+    <span class="icon-btn"><i data-icon="close"></i></span>
+    <span class="strand s-speak" style="font-size:14px;padding:6px 14px"><i data-icon="mic"></i>Speak</span>
+    <span class="t-label-m c-2">Rana’s day in order</span>
+    <div class="progress"><span class="done"></span><span class="now"></span></div>
+    <span class="t-label-m c-2">2 of 2</span>
+  </header>
+
+  <div class="row gap-xl" style="padding:0 48px 72px;flex:1">
+    <div class="col gap-lg grow">
+      <div class="card" style="gap:14px;padding:28px 32px">
+        <span class="t-body-m c-3">Tell me in your own words</span>
+        <span class="t-read-l">Tell Rana’s rainy day. Use first, next, then.</span>
+        <div class="row gap-sm"><div class="col center gap-2xs"><svg width="100" height="80" viewBox="0 0 100 80" aria-hidden="true"><rect x="10" y="10" width="80" height="60" rx="6" fill="#D3E7F7"/><path d="M30 20l-4 10M50 20l-4 10M70 20l-4 10M40 40l-4 10M60 40l-4 10" stroke="#3D8FD1" stroke-width="3" stroke-linecap="round"/></svg><span class="t-label-m c-3">First</span></div><div class="col center gap-2xs"><svg width="100" height="80" viewBox="0 0 100 80" aria-hidden="true"><rect x="10" y="10" width="80" height="60" rx="6" fill="#FFF5DB"/><circle cx="38" cy="34" r="10" fill="#E0B48F"/><rect x="28" y="44" width="20" height="20" rx="5" fill="#3D8FD1"/><rect x="50" y="42" width="26" height="18" rx="2" fill="#E0705A"/></svg><span class="t-label-m c-3">Next</span></div><div class="col center gap-2xs"><svg width="100" height="80" viewBox="0 0 100 80" aria-hidden="true"><rect x="10" y="10" width="80" height="60" rx="6" fill="#E7F4EA"/><path d="M30 44h40l-8 12H38z" fill="#fff" stroke="#7B8898" stroke-width="2"/><path d="M50 22v22M50 24l14 18H50z" fill="#fff" stroke="#7B8898" stroke-width="2"/></svg><span class="t-label-m c-3">Then</span></div><div class="col center gap-2xs"><svg width="100" height="80" viewBox="0 0 100 80" aria-hidden="true"><rect x="10" y="10" width="80" height="60" rx="6" fill="#EAF3FB"/><ellipse cx="50" cy="56" rx="32" ry="8" fill="#3D8FD1"/><path d="M36 48h28l-5 7H41z" fill="#fff" stroke="#7B8898" stroke-width="2"/></svg><span class="t-label-m c-3">Last</span></div></div>
+        <div class="row gap-sm"><span class="btn btn-secondary"><i data-icon="speaker"></i>Hear the question</span><span class="btn btn-ghost"><i data-icon="play"></i>Watch how</span></div>
+      </div>
+
+      <div class="card" style="flex-direction:row;align-items:center;gap:20px;padding:20px 28px">
+        <span class="icon-btn brand"><i data-icon="play"></i></span>
+        <div class="col gap-2xs grow">
+          <span class="t-label-m">Your answer · 0:21</span>
+          <div class="wave" id="wave"></div>
+        </div>
+        <span class="btn btn-secondary btn-lg"><i data-icon="mic"></i>Say it again</span>
+      </div>
+      <p class="t-read-m c-2" style="padding:0 8px">“First it rained. Next Rana stay home and read a book. Then Rana make a paper boat … and it float on the puddle.”</p>
+    </div>
+
+    <div class="col gap-md" style="width:380px">
+      <div class="row gap-sm" style="align-items:flex-end">
+        <img class="companion" src="../assets/companion-cheer.svg" alt="">
+        <div class="bubble grow"><p class="t-read-m">You told the whole day in order!</p></div>
+      </div>
+      <div class="card" style="gap:16px;box-shadow:var(--shadow-card), inset 0 0 0 2px var(--color-accent-companion)">
+        <div class="fb"><span class="c-good"><i data-icon="check"></i></span><p class="t-read-m" style="font-size:20px">You used <b>first, next, then</b>.</p></div>
+        <div class="fb"><span class="c-good"><i data-icon="check"></i></span><p class="t-read-m" style="font-size:20px">You said what Rana did: <b>read a book, made a boat</b>.</p></div>
+        <div class="fb"><span style="color:var(--color-accent-star)"><i data-icon="sparkle"></i></span><p class="t-read-m" style="font-size:20px">Try this: “Rana <b>stayed</b> home.”</p></div>
+      </div>
+      <span class="btn btn-primary btn-lg" style="align-self:stretch">Finish<i data-icon="chevron"></i></span>
+    </div>
+  </div>
+  <span class="proto-note">Prototype · simulated results</span>
+</div></div></div></main>
+<script>
+(function () {
+  var h = [18,30,46,26,52,38,20,44,58,34,24,48,40,22,36,54,28,16,42,30,50,26,18,38,46,24,32,20,14,26];
+  document.getElementById('wave').innerHTML = h.map(function (v, i) { return '<span style="height:' + v + 'px;opacity:' + (i < 21 ? 1 : .35) + '"></span>'; }).join('');
+})();
+</script>
+<script src="../js/app.js"></script>
+</body>
+</html>

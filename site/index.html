@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learnora · Round 1 mockup v2</title>
+<link rel="icon" type="image/svg+xml" href="assets/companion-happy.svg">
+<link rel="stylesheet" href="css/app.css">
+<style>
+  body { background: var(--color-bg-canvas); }
+  .page-wrap { max-width: 1240px; margin: 0 auto; padding: 48px 32px 80px; display: flex; flex-direction: column; gap: 32px; }
+  .hero { display: flex; gap: 32px; align-items: center; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 24px; }
+  .shot { background: var(--color-bg-surface); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); overflow: hidden; display: flex; flex-direction: column; transition: box-shadow .2s, transform .2s; color: inherit; }
+  .shot:hover { box-shadow: var(--shadow-lift); transform: translateY(-2px); }
+  .thumb { position: relative; width: 100%; aspect-ratio: 1472 / 932; overflow: hidden; background: #E9ECEF; }
+  .thumb iframe { position: absolute; top: 0; left: 0; width: 1472px; height: 932px; border: 0; transform-origin: 0 0; pointer-events: none; }
+  .shot .m { padding: 14px 18px 18px; display: flex; flex-direction: column; gap: 4px; }
+  .flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font: 500 14px/1.4 var(--font-ui); color: var(--color-text-secondary); }
+  .flow span.step { background: var(--color-bg-surface); box-shadow: var(--shadow-card); border-radius: 999px; padding: 6px 14px; }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+  <div class="hero">
+    <img class="companion lg glow" src="assets/companion-cheer.svg" alt="">
+    <div class="col gap-sm">
+      <span class="t-label-s c-3">AETHERMIND 2026 · ROUND 1 · STATIC MOCKUP · V2</span>
+      <h1 class="t-display-xl">Learnora: every lesson listens</h1>
+      <p class="t-heading-m c-brand">A platform for children’s language skills, helping identify the signs of dyslexia early.</p>
+      <p class="t-body-l c-2" style="max-width:720px">Reading, writing, listening and speaking for every child from Grade 1 to Grade 5. Teachers assign ready-made lessons by class and level, every child gets their own version, and every lesson listens. Parents and teachers see what to do next.</p>
+      <div class="row wrap gap-sm">
+        <a class="btn btn-primary" href="screens/01-create-classroom.html"><i data-icon="eye"></i>Start the walkthrough</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="flow"><span class="step">Teacher picks a lesson by class and level</span>→<span class="step">Each child gets their own version</span>→<span class="step">Child reads, writes, listens and speaks</span>→<span class="step">Signs of dyslexia are spotted early</span>→<span class="step">Parent and teacher see progress</span></div>
+
+  <div class="grid" id="grid"></div>
+
+  <p class="t-body-s c-3">Prototype with simulated results. Static HTML/CSS only: no backend, database, API or AI code (Aethermind rule until 11 Dec, 12:00). Use ← → keys to move between screens.</p>
+</div>
+<script>
+  var DEV = { '01': 'Desktop · teacher', '01b': 'Desktop · teacher', '02': 'Desktop · teacher', '03': 'Desktop · teacher', '04': 'Tablet · child', '05a': 'Tablet · child', '05b': 'Tablet · child', '05c': 'Tablet · child', '05d': 'Tablet · child', '05e': 'Tablet · child (Grade 1)', '06': 'Desktop · teacher', '07': 'Desktop · teacher', '08': 'Phone · parent', '09': 'Desktop · school / parent' };
+</script>
+<script src="js/app.js"></script>
+<script>
+(function () {
+  var g = document.getElementById('grid');
+  g.innerHTML = window.SCREENS.map(function (s) {
+    return '<a class="shot" href="screens/' + s[1] + '"><div class="thumb"><iframe loading="lazy" tabindex="-1" src="screens/' + s[1] + '?embed"></iframe></div>' +
+      '<div class="m"><span class="t-heading-s">' + s[0] + ' · ' + s[2] + '</span><span class="t-body-s c-3">' + DEV[s[0]] + '</span></div></a>';
+  }).join('');
+  function scale() { document.querySelectorAll('.thumb').forEach(function (t) { t.firstChild.style.transform = 'scale(' + (t.clientWidth / 1472) + ')'; }); }
+  scale(); window.addEventListener('resize', scale);
+})();
+</script>
+</body>
+</html>

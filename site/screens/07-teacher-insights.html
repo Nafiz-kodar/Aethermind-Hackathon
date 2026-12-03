@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>07 Insights · Learnora mockup</title>
+<link rel="icon" type="image/svg+xml" href="../assets/companion-happy.svg">
+<link rel="stylesheet" href="../css/app.css">
+<style>
+  .grid-card { padding: 20px 20px 0; gap: 12px; min-height: 0; flex: 1; }
+  .sgrid { display: grid; grid-template-columns: 96px 132px repeat(8, 44px); align-items: center; row-gap: 6px; }
+  .sgrid .h { font: 500 11px/1.2 var(--font-ui); color: var(--color-text-tertiary); text-align: center; }
+  .sgrid .h.l { text-align: left; }
+  .sgrid .h.hl { color: var(--color-text-brand); }
+  .sgrid .n { font: 500 14px/1 var(--font-ui); }
+  .sgrid .sh { font: 600 11px/1 var(--font-ui); text-align: center; padding: 5px 0; border-radius: 6px; margin: 0 3px 2px; }
+  .sgrid .cell { width: 36px; height: 24px; justify-self: center; border-radius: 7px; }
+  .sgrid .hl-col { box-shadow: 0 0 0 2px var(--color-bg-surface), 0 0 0 3.5px var(--color-brand-primary); }
+  .scroll { overflow: hidden; flex: 1; min-height: 0; position: relative; }
+  .scroll::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 56px; background: linear-gradient(rgba(255,255,255,0), #fff); }
+  .legend { display: flex; gap: 14px; font: 400 12px/1 var(--font-ui); color: var(--color-text-secondary); align-items: center; }
+  .legend span { white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
+  .legend i.cell { width: 14px; height: 14px; border-radius: 4px; }
+  .sum-row { display: flex; align-items: center; justify-content: space-between; }
+</style>
+</head>
+<body data-screen="07">
+<main class="stage-main"><div class="fit"><div class="device desktop"><div class="app-teacher">
+  <aside class="sidebar" data-active="Insights"></aside>
+  <section class="main" style="gap:20px;padding-bottom:28px">
+    <div class="page-head">
+      <div class="grow">
+        <div class="crumb">Insights &nbsp;/&nbsp; Grade 2B English</div>
+        <h1 class="t-display-l">Grade 2B this week</h1>
+      </div>
+      <span class="chip chip-brand">Term 2 · Unit 6 · week 3</span><span class="chip selected">This week</span><span class="chip">This term</span>
+      <span class="proto-note" style="align-self:center">Prototype · simulated results</span>
+    </div>
+
+    <div class="row gap-md">
+      <div class="stat"><span class="t-body-s c-2">Lessons done</span><span class="v">28 / 32</span><span class="t-body-s c-good">+4 from last week</span></div>
+      <div class="stat"><span class="t-body-s c-2">Term check screened</span><span class="v">29 / 32</span><span class="t-body-s c-3">3 awaiting consent</span></div>
+      <div class="stat"><span class="t-body-s c-2">Speaking answers</span><span class="v">27</span><span class="t-body-s c-3">recorded this week</span></div>
+      <div class="stat"><span class="t-body-s c-2">Stalled skills</span><span class="v">2</span><span class="t-body-s c-watch">Need a new plan</span></div>
+    </div>
+
+    <div class="row top gap-lg" style="flex:1;min-height:0;align-items:stretch">
+      <div class="card grid-card grow">
+        <div class="row between">
+          <h2 class="t-heading-s" style="white-space:nowrap">Skills grid · 4 skills</h2>
+          <div class="legend"><span><i class="cell lv-m"></i>Mastered</span><span><i class="cell lv-d"></i>Developing</span><span><i class="cell lv-n"></i>Needs support</span><span><i class="cell lv-x"></i>Not started</span></div>
+        </div>
+        <div class="scroll"><div class="sgrid" id="grid"></div></div>
+      </div>
+
+      <div class="col gap-sm" style="width:372px">
+        <div class="card" style="gap:10px;padding:20px">
+          <div class="row"><div class="tile wash-brand" style="width:40px;height:40px"><i data-icon="users"></i></div><span class="t-heading-s grow">Small-group idea</span></div>
+          <p class="t-body-m"><b>6 children</b> need support in <b>Decoding</b> (Read).</p>
+          <div class="row between"><div class="avatar-stack"><span class="avatar">AY</span><span class="avatar">SA</span><span class="avatar">AR</span><span class="avatar">LA</span><span class="avatar">RE</span><span class="avatar">EH</span></div>
+          <span class="btn btn-primary"><i data-icon="plus"></i>Make a group</span></div>
+        </div>
+        <div class="card" style="gap:6px;padding:20px">
+          <div class="row"><div class="tile wash-watch" style="width:40px;height:40px"><i data-icon="trend"></i></div><span class="t-heading-s grow">Stalled</span><a class="t-label-m" href="#">See plan →</a></div>
+          <p class="t-body-s c-2"><b style="color:var(--color-text-primary)">Tanvir</b>: reading fluency hasn’t moved in 3 weeks of practice.</p>
+        </div>
+        <div class="card" style="gap:10px;padding:20px">
+          <div class="row between"><span class="t-heading-s">Term check results</span><span class="t-body-s c-3">29 of 32</span></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px 16px">
+            <div class="sum-row"><span class="band sm band-good">On track</span><span class="t-label-m">21</span></div>
+            <div class="sum-row"><span class="band sm band-watch">Watch</span><span class="t-label-m">5</span></div>
+            <div class="sum-row"><span class="band sm band-esl">English</span><span class="t-label-m">2</span></div>
+            <div class="sum-row"><span class="band sm band-refer">Specialist</span><span class="t-label-m">1</span></div>
+            <div class="sum-row"><span class="band sm band-pending">No consent</span><span class="t-label-m">3</span></div>
+          </div>
+          <div class="row gap-xs t-body-s c-2"><i data-icon="clipboard"></i>Week 7 re-check: 6 children · due this week</div>
+          <a class="t-label-m" href="#">How to talk to a parent about a specialist check →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div></div></div></main>
+<script src="../data/mock.js"></script>
+<script>
+(function () {
+  var M = window.MOCK, g = document.getElementById('grid');
+  var short = ['Sounds', 'Decode', 'Fluency', 'Under&shy;stand', 'Letters', 'Spell', 'Listen', 'Speak'];
+  var h = '<span></span><span></span>';
+  M.strands.forEach(function (st) { h += '<span class="sh s-' + st[2] + '" style="grid-column:span ' + st[1] + '">' + st[0] + '</span>'; });
+  h += '<span class="h l">Child</span><span class="h l">Term check</span>';
+  short.forEach(function (s, i) { h += '<span class="h' + (i === 1 ? ' hl' : '') + '">' + s + '</span>'; });
+  M.children.forEach(function (c) {
+    h += '<span class="n">' + c[0] + '</span><span><span class="band sm band-' + c[2] + '">' + M.bandLabel[c[2]] + '</span></span>';
+    c[1].split('').forEach(function (lv, i) { h += '<span class="cell lv-' + lv + (i === 1 && lv === 'n' ? ' hl-col' : '') + '"></span>'; });
+  });
+  g.innerHTML = h;
+})();
+</script>
+<script src="../js/app.js"></script>
+</body>
+</html>

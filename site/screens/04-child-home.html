@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>04 Child home · Learnora mockup</title>
+<link rel="icon" type="image/svg+xml" href="../assets/companion-happy.svg">
+<link rel="stylesheet" href="../css/app.css">
+<style>
+  .skills4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .sk { background: var(--color-bg-surface); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); padding: 18px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+  .sk .pips { display: flex; gap: 5px; } .sk .pips span { width: 10px; height: 10px; border-radius: 50%; background: var(--color-bg-subtle); }
+  .sk .pips .on { background: var(--color-status-good); }
+</style>
+</head>
+<body data-screen="04">
+<main class="stage-main"><div class="fit"><div class="device tablet"><div class="app-child">
+  <header class="child-top">
+    <div class="avatar lg">A</div>
+    <span class="t-read-l">Hi, Ayaan!</span>
+    <span class="chip" style="margin-left:4px">Grade 2B</span>
+    <span class="grow"></span>
+    <span class="star-pill"><i data-icon="star"></i>24</span>
+  </header>
+
+  <div class="row top gap-xl" style="padding:8px 32px;flex:1">
+    <div class="col center gap-md" style="width:260px">
+      <div class="bubble"><p class="t-read-m">Today we read a story about the rain. I’ll be right here!</p></div>
+      <img class="companion lg glow" src="../assets/companion-happy.svg" alt="Your companion">
+      <span class="t-body-s c-3">Your buddy is growing a new leaf</span>
+    </div>
+
+    <div class="col gap-md grow">
+      <div class="card" style="flex-direction:row;align-items:center;box-shadow:var(--shadow-card), inset 0 0 0 2px var(--color-brand-primary-soft)">
+        <div class="tile xl wash-brand"><i data-icon="book"></i></div>
+        <div class="col gap-2xs grow">
+          <span class="chip chip-brand" style="align-self:flex-start">Due today · Ms Nusrat</span>
+          <span class="t-read-m">The monsoon passage</span>
+          <span class="t-body-s c-3">Monsoon and rivers · lesson 8 · 13 min</span>
+        </div>
+        <span class="btn btn-primary btn-lg">Start<i data-icon="chevron"></i></span>
+      </div>
+
+      <h2 class="t-read-l" style="margin-top:4px">My skills</h2>
+      <div class="skills4">
+        <div class="sk"><div class="tile lg s-read"><i data-icon="book"></i></div><span class="t-read-m">Read</span><div class="pips"><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div></div>
+        <div class="sk"><div class="tile lg s-write"><i data-icon="pencil"></i></div><span class="t-read-m">Write</span><div class="pips"><span class="on"></span><span class="on"></span><span></span><span></span></div></div>
+        <div class="sk"><div class="tile lg s-listen"><i data-icon="headphones"></i></div><span class="t-read-m">Listen</span><div class="pips"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></div></div>
+        <div class="sk"><div class="tile lg s-speak"><i data-icon="mic"></i></div><span class="t-read-m">Speak</span><div class="pips"><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div></div>
+      </div>
+
+      <div class="card" style="flex-direction:row;align-items:center;box-shadow:var(--shadow-card), inset 0 0 0 2px var(--color-accent-companion)">
+        <div class="tile xl wash-companion" style="color:var(--color-accent-star)"><i data-icon="star"></i></div>
+        <div class="col gap-2xs grow">
+          <span class="t-read-m">10-minute practice</span>
+          <span class="t-body-m c-2">ea and ee words · b and d · picked just for you</span>
+        </div>
+        <span class="btn btn-secondary btn-lg">Play<i data-icon="chevron"></i></span>
+      </div>
+    </div>
+  </div>
+  <span class="proto-note">Prototype · simulated results</span>
+</div></div></div></main>
+<script src="../js/app.js"></script>
+</body>
+</html>

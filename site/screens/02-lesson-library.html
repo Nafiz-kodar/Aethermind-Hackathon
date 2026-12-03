@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Lesson library · Learnora mockup</title>
+<link rel="icon" type="image/svg+xml" href="../assets/companion-happy.svg">
+<link rel="stylesheet" href="../css/app.css">
+<style>
+  .lib { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .lib .card { gap: 8px; padding: 16px 18px; }
+  .lib .card.pick { box-shadow: var(--shadow-card), inset 0 0 0 2px var(--color-brand-primary); }
+  .tabs { display: flex; gap: 4px; padding: 4px; background: var(--color-bg-subtle); border-radius: var(--radius-full); align-self: flex-start; }
+  .tabs span { padding: 6px 14px; border-radius: var(--radius-full); font: 500 14px/1.4 var(--font-ui); color: var(--color-text-secondary); }
+  .tabs span.on { background: var(--color-bg-surface); color: var(--color-text-primary); box-shadow: var(--shadow-card); }
+  .road { box-shadow: none; background: transparent; border: 1.5px dashed var(--color-border-strong); }
+  .unitbar { display: flex; align-items: center; gap: 16px; padding: 12px 16px; background: var(--color-bg-surface); border-radius: var(--radius-md); box-shadow: var(--shadow-card); }
+  .dots { display: flex; gap: 6px; }
+  .dots span { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; font: 600 12px/1 var(--font-ui); background: var(--color-bg-subtle); color: var(--color-text-tertiary); }
+  .dots .d { background: var(--color-status-good-wash); color: var(--color-status-good-text); }
+  .dots .s { background: var(--color-brand-primary); color: #fff; }
+  .select { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border-radius: var(--radius-sm); box-shadow: inset 0 0 0 1.5px var(--color-border-strong); font: 500 14px/1 var(--font-ui); background: var(--color-bg-surface); }
+</style>
+</head>
+<body data-screen="02">
+<main class="stage-main"><div class="fit"><div class="device desktop"><div class="app-teacher">
+  <aside class="sidebar" data-active="Library"></aside>
+  <section class="main" style="gap:16px;padding-top:32px">
+    <div class="page-head">
+      <div class="grow">
+        <div class="crumb">Library &nbsp;/&nbsp; Grade 2 &nbsp;/&nbsp; Term 2 &nbsp;/&nbsp; Unit 6 &nbsp; <span class="proto-note">Prototype · simulated results</span></div>
+        <h1 class="t-display-l">Lesson library</h1>
+        <p class="t-body-m c-2">Ready-made lessons for every class, term and unit. Pick one, and every child gets their own version.</p>
+      </div>
+      <span class="btn btn-secondary"><i data-icon="eye"></i>Preview as child</span>
+      <span class="btn btn-primary"><i data-icon="users"></i>Assign</span>
+    </div>
+
+    <div class="col gap-sm">
+      <div class="row between">
+        <div class="tabs"><span>Grade 1</span><span class="on">Grade 2</span><span>Grade 3</span><span>Grade 4</span><span>Grade 5</span></div>
+        <div class="row gap-xs"><span class="select">Term 2 · May–Aug <i data-icon="chevron"></i></span><span class="select">Unit 6 · Monsoon and rivers <i data-icon="chevron"></i></span></div>
+      </div>
+      <div class="row between">
+        <div class="row gap-xs"><span class="t-label-m c-2" style="margin-right:4px">Preview level</span><span class="chip">1 · Starter</span><span class="chip selected">2 · Building</span><span class="chip">3 · Confident</span></div>
+        <div class="row gap-xs"><span class="t-label-m c-2" style="margin-right:4px">Skill</span><span class="chip selected">All four</span><span class="strand s-read"><i data-icon="book"></i>Read</span><span class="strand s-write"><i data-icon="pencil"></i>Write</span><span class="strand s-listen"><i data-icon="headphones"></i>Listen</span><span class="strand s-speak"><i data-icon="mic"></i>Speak</span></div>
+      </div>
+    </div>
+
+    <div class="unitbar">
+      <div class="col gap-2xs"><span class="t-label-m">Unit 6 · Monsoon and rivers</span><span class="t-body-s c-3">ea, ee · -ed · rain, river, boat, cloud · weeks 5–7</span></div>
+      <span class="grow"></span>
+      <div class="dots"><span class="d">1</span><span class="d">2</span><span class="d">3</span><span class="d">4</span><span class="d">5</span><span class="d">6</span><span class="d">7</span><span class="s">8</span><span>9</span><span>10</span></div>
+      <span class="t-body-s c-3">7 done · lesson 8 selected</span>
+    </div>
+
+    <div class="row top gap-lg">
+      <div class="lib grow">
+        <div class="card">
+          <span class="t-label-s c-3">WEEK 2 · LESSON 5</span>
+          <span class="t-heading-s">Spell ea and ee</span>
+          <p class="t-body-s c-2">tree, leaf, clean, deep, sea. Sound-alike spellings (“leef”) are marked separately.</p>
+          <div class="row wrap gap-xs"><span class="strand s-write"><i data-icon="pencil"></i>Write</span></div>
+          <span class="t-body-s c-3">≈ 12 min · <span class="c-good">Done by 31 of 32</span></span>
+        </div>
+        <div class="card">
+          <span class="t-label-s c-3">WEEK 2 · LESSON 6</span>
+          <span class="t-heading-s">It rained!</span>
+          <p class="t-body-s c-2">Read past-tense sentences, then spell rained, splashed, looked.</p>
+          <div class="row wrap gap-xs"><span class="strand s-read"><i data-icon="book"></i>Read</span><span class="strand s-write"><i data-icon="pencil"></i>Write</span></div>
+          <span class="t-body-s c-3">≈ 13 min · <span class="c-good">Done by 30 of 32</span></span>
+        </div>
+        <div class="card">
+          <span class="t-label-s c-3">WEEK 2 · LESSON 7</span>
+          <span class="t-heading-s">Rana’s day in order</span>
+          <p class="t-body-s c-2">Put 4 pictures in order, then retell with first, next, then, last.</p>
+          <div class="row wrap gap-xs"><span class="strand s-listen"><i data-icon="headphones"></i>Listen</span><span class="strand s-speak"><i data-icon="mic"></i>Speak</span></div>
+          <span class="t-body-s c-3">≈ 12 min · <span class="c-good">Done by 29 of 32</span></span>
+        </div>
+        <div class="card pick">
+          <span class="t-label-s c-brand">WEEK 3 · LESSON 8 · SELECTED</span>
+          <span class="t-heading-s">The monsoon passage</span>
+          <p class="t-body-s c-2">Read a levelled passage aloud (about 30 / 60 / 100 words), then answer 2 questions.</p>
+          <div class="row wrap gap-xs"><span class="strand s-read"><i data-icon="book"></i>Read</span><span class="strand s-listen"><i data-icon="quiz"></i>Quiz</span></div>
+          <span class="t-body-s c-3">≈ 13 min</span>
+        </div>
+        <div class="card">
+          <span class="t-label-s c-3">WEEK 3 · LESSON 9</span>
+          <span class="t-heading-s">My rainy day</span>
+          <p class="t-body-s c-2">Write a recount with first, next, then. On the board, or on paper with a photo.</p>
+          <div class="row wrap gap-xs"><span class="strand s-write"><i data-icon="pencil"></i>Write</span><span class="strand s-write"><i data-icon="camera"></i>Paper + photo</span></div>
+          <span class="t-body-s c-3">≈ 15 min</span>
+        </div>
+        <div class="card">
+          <span class="t-label-s c-3">WEEK 3 · LESSON 10</span>
+          <span class="t-heading-s">Unit check</span>
+          <p class="t-body-s c-2">One item per skill. Updates each child’s level; never sets a band.</p>
+          <div class="row wrap gap-xs"><span class="strand s-read"><i data-icon="book"></i>Read</span><span class="strand s-write"><i data-icon="pencil"></i>Write</span><span class="strand s-listen"><i data-icon="headphones"></i>Listen</span><span class="strand s-speak"><i data-icon="mic"></i>Speak</span></div>
+          <span class="t-body-s c-3">≈ 12 min</span>
+        </div>
+      </div>
+
+      <div class="col gap-md" style="width:340px">
+        <div class="card" style="gap:11px;padding:20px">
+          <div class="row gap-xs"><span class="c-2"><i data-icon="eye"></i></span><h2 class="t-heading-s">Inside “The monsoon passage”</h2></div>
+          <div class="row gap-sm"><div class="tile s-read"><i data-icon="book"></i></div><div class="col gap-2xs"><span class="t-label-m">Read aloud</span><span class="t-body-s c-2">“Rana’s rainy day”. Words light up as the child reads</span></div></div>
+          <div class="row gap-sm"><div class="tile s-listen"><i data-icon="quiz"></i></div><div class="col gap-2xs"><span class="t-label-m">Quiz</span><span class="t-body-s c-2">“Why did Rana stay home?”</span></div></div>
+          <div class="divider"></div>
+          <span class="t-label-m">Three levels</span>
+          <p class="t-body-s c-2"><b>1</b> ≈30 words, hears it first · <b>2</b> ≈60 words alone · <b>3</b> ≈100 words + a why question</p>
+          <p class="t-body-s c-3">Scored: words read right, wrong or skipped, and words per minute.</p>
+        </div>
+        <div class="card road" style="gap:6px;padding:14px 18px">
+          <div class="row gap-xs"><span class="chip">Roadmap</span><span class="t-label-m">Lesson builder · curriculum packs</span></div>
+          <p class="t-body-s c-3">Teachers build their own lessons; Cambridge- and Oxford-style packs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div></div></div></main>
+<script src="../js/app.js"></script>
+</body>
+</html>

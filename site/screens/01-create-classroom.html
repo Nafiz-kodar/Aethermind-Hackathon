@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 Create classroom · Learnora mockup</title>
+<link rel="icon" type="image/svg+xml" href="../assets/companion-happy.svg">
+<link rel="stylesheet" href="../css/app.css">
+</head>
+<body data-screen="01">
+<main class="stage-main"><div class="fit"><div class="device desktop"><div class="app-teacher">
+  <aside class="sidebar" data-active="Classes"></aside>
+  <section class="main">
+    <div class="page-head">
+      <div class="grow">
+        <div class="crumb">Classes &nbsp;/&nbsp; New classroom</div>
+        <h1 class="t-display-l">Create a classroom</h1>
+        <p class="t-body-m c-2">Pick a class and level. Lessons for all four language skills come ready-made for that class.</p>
+      </div>
+    </div>
+
+    <div class="row top gap-lg">
+      <div class="card grow" style="gap:20px">
+        <h2 class="t-heading-s">Classroom details</h2>
+        <div class="field"><span class="t-label-m">Class name</span><div class="input">Grade 2B English</div></div>
+        <div class="col">
+          <span class="t-label-m">Class level</span>
+          <div class="row wrap gap-xs"><span class="chip">Grade 1</span><span class="chip selected">Grade 2</span><span class="chip">Grade 3</span><span class="chip">Grade 4</span><span class="chip">Grade 5</span></div>
+        </div>
+        <div class="col">
+          <span class="t-label-m">Starting level</span>
+          <div class="row gap-xs"><span class="chip">Level 1 · Starter</span><span class="chip selected">Level 2 · Building</span><span class="chip">Level 3 · Confident</span></div>
+          <p class="t-body-s c-3">Just a starting point. After the Term check, each child moves to their own level in each skill.</p>
+        </div>
+        <div class="col">
+          <span class="t-label-m">School year starts</span>
+          <div class="row gap-xs"><span class="chip selected">January</span><span class="chip">July</span><span class="t-body-s c-3" style="margin-left:6px">Grade 2 plan: 3 terms · 12 units · starts at Term 1, Unit 1</span></div>
+        </div>
+        <div class="col">
+          <span class="t-label-m">Skills</span>
+          <div class="row gap-xs"><span class="strand s-read"><i data-icon="book"></i>Read</span><span class="strand s-write"><i data-icon="pencil"></i>Write</span><span class="strand s-listen"><i data-icon="headphones"></i>Listen</span><span class="strand s-speak"><i data-icon="mic"></i>Speak</span></div>
+        </div>
+        <div class="row gap-md">
+          <div class="field grow"><span class="t-label-m">Number of children</span><div class="input">32</div></div>
+          <div class="col gap-2xs grow" style="padding-top:28px"><span class="t-label-m">Adds 32 · 212 of 300 students</span><span class="t-body-s c-3">Sunflower School · Playbook+ plan</span></div>
+        </div>
+        <div class="row gap-sm">
+          <span class="btn btn-primary"><i data-icon="plus"></i>Create classroom</span>
+          <span class="btn btn-ghost">Cancel</span>
+        </div>
+      </div>
+
+      <div class="card" style="width:480px;gap:18px">
+        <div class="row"><div class="tile wash-good"><i data-icon="check"></i></div><h2 class="t-heading-s">Grade 2B English is ready</h2></div>
+        <span class="t-label-m c-2">Class code</span>
+        <div class="row between wash-brand" style="padding:16px 24px;border-radius:var(--radius-md)">
+          <span class="t-display-xl c-brand" style="letter-spacing:.08em">SHIP 42</span>
+          <span class="btn btn-secondary"><i data-icon="copy"></i>Copy</span>
+        </div>
+        <div class="row gap-lg">
+          <svg width="132" height="132" viewBox="0 0 126 126" aria-label="QR code placeholder" style="flex:none">
+            <rect width="126" height="126" fill="#fff"/>
+            <g fill="#1F3047" id="qr"></g>
+          </svg>
+          <div class="col gap-sm grow">
+            <p class="t-body-s c-2">Children scan this or type the code, then tap their own picture PIN (no passwords).</p>
+            <span class="btn btn-secondary"><i data-icon="clipboard"></i>Print QR sheet</span>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <div class="row gap-xs"><i data-icon="globe"></i><span class="t-label-m">Parent link code: P-7K3Q</span></div>
+        <p class="t-body-s c-3">Sent home with the consent form (Bangla + English). Screening starts only after a parent gives consent.</p>
+      </div>
+    </div>
+    <span class="proto-note">Prototype · simulated results</span>
+  </section>
+</div></div></div></main>
+<script>
+// deterministic QR-like placeholder
+(function () {
+  var g = document.getElementById('qr'), m = 6, N = 21, s = 7, h = '';
+  function r() { s = (s * 9301 + 49297) % 233280; return s / 233280; }
+  function finder(x, y) { return '<rect x="'+x*m+'" y="'+y*m+'" width="'+7*m+'" height="'+7*m+'"/><rect x="'+(x+1)*m+'" y="'+(y+1)*m+'" width="'+5*m+'" height="'+5*m+'" fill="#fff"/><rect x="'+(x+2)*m+'" y="'+(y+2)*m+'" width="'+3*m+'" height="'+3*m+'"/>'; }
+  for (var i = 0; i < N; i++) for (var j = 0; j < N; j++) {
+    var f = (i < 8 && j < 8) || (i > 12 && j < 8) || (i < 8 && j > 12);
+    if (!f && r() > 0.52) h += '<rect x="'+i*m+'" y="'+j*m+'" width="'+m+'" height="'+m+'"/>';
+  }
+  g.innerHTML = h + finder(0,0) + finder(14,0) + finder(0,14);
+})();
+</script>
+<script src="../js/app.js"></script>
+</body>
+</html>

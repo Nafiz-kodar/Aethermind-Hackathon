@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05a Read · Learnora mockup</title>
+<link rel="icon" type="image/svg+xml" href="../assets/companion-happy.svg">
+<link rel="stylesheet" href="../css/app.css">
+<style>
+  .passage .word { font-size: 34px; padding: 2px 6px; letter-spacing: .08em; }
+  .passage .words { word-spacing: .2em; }
+  .passage .words { justify-content: flex-start; gap: 6px 8px; }
+  .passage .w-up { color: var(--color-text-tertiary); }
+</style>
+</head>
+<body data-screen="05a">
+<main class="stage-main"><div class="fit"><div class="device tablet"><div class="app-child">
+  <header class="child-top" style="gap:24px;height:96px">
+    <span class="icon-btn"><i data-icon="close"></i></span>
+    <span class="strand s-read" style="font-size:14px;padding:6px 14px"><i data-icon="book"></i>Read</span>
+    <span class="t-label-m c-2">The monsoon passage</span>
+    <div class="progress"><span class="now"></span><span></span></div>
+    <span class="t-label-m c-2">1 of 2</span>
+  </header>
+
+  <div class="col center gap-lg" style="padding:0 48px 72px;flex:1;justify-content:center">
+    <div class="card passage" style="width:100%;padding:28px 36px;gap:12px">
+      <div class="row between"><div class="row gap-sm"><span class="t-body-m c-3">Read the story out loud</span><span class="btn btn-ghost" style="height:36px"><i data-icon="play"></i>Watch how</span></div><span class="chip chip-companion"><i data-icon="mic"></i>I’m listening</span></div>
+      <div class="row top gap-lg">
+        <div class="words grow"><span class="word w-correct">It</span><span class="word w-correct">is</span><span class="word w-correct">the</span><span class="word w-correct">rainy</span><span class="word w-correct">season.</span><span class="word w-correct">Rain</span><span class="word w-correct">falls</span><span class="word w-correct">on</span><span class="word w-correct">the</span><span class="word w-correct">green</span><span class="word w-correct">trees.</span><span class="word w-correct">The</span><span class="word w-correct">river</span><span class="word w-correct">is</span><span class="word w-correct">deep.</span><span class="word w-correct">Rana</span><span class="word w-correct">sees</span><span class="word w-correct">a</span><span class="word w-correct">boat</span><span class="word w-correct">on</span><span class="word w-correct">the</span><span class="word w-retry">stream.</span><span class="word w-current">Rana</span><span class="word w-up">stays</span><span class="word w-up">home</span><span class="word w-up">and</span><span class="word w-up">reads.</span></div>
+        <svg width="200" height="150" viewBox="0 0 200 150" aria-hidden="true" style="flex:none;border-radius:16px;background:#EAF3FB"><ellipse cx="70" cy="34" rx="34" ry="16" fill="#B7C0CB"/><ellipse cx="120" cy="30" rx="40" ry="18" fill="#B7C0CB"/><path d="M60 56l-6 14M84 56l-6 14M108 56l-6 14M132 56l-6 14M156 56l-6 14" stroke="#3D8FD1" stroke-width="3" stroke-linecap="round"/><path d="M0 112q25-10 50 0t50 0 50 0 50 0v38H0z" fill="#3D8FD1"/><path d="M70 104h52l-8 12H78z" fill="#E0705A"/><rect x="94" y="80" width="3" height="24" fill="#4A5B70"/><path d="M97 82l16 18H97z" fill="#fff"/></svg>
+      </div>
+    </div>
+
+    <div class="row gap-lg" style="width:100%">
+      <img class="companion" src="../assets/companion-listening.svg" alt="">
+      <div class="row gap-lg grow wash-watch" style="padding:22px 24px;border-radius:var(--radius-lg);color:inherit">
+        <div class="col gap-2xs grow">
+          <span class="t-read-m">So close! Try it in parts:</span>
+          <span class="t-read-xl bold">str · <span class="c-brand">ea</span> · m</span>
+        </div>
+        <span class="icon-btn xl"><i data-icon="speaker"></i></span>
+      </div>
+    </div>
+
+    <div class="row gap-lg">
+      <span class="btn btn-secondary btn-lg"><i data-icon="speaker"></i>Read to me</span>
+      <span class="btn btn-primary btn-lg"><i data-icon="mic"></i>Read “stream” again</span>
+    </div>
+  </div>
+  <span class="proto-note">Prototype · simulated results</span>
+</div></div></div></main>
+<script src="../js/app.js"></script>
+</body>
+</html>
