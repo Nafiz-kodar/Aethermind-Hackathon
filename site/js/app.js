@@ -64,7 +64,7 @@
   function sidebar(el) {
     var active = el.getAttribute('data-active');
     var items = [['Classes', 'users'], ['Curriculum', 'map'], ['Library', 'book'], ['Assigned', 'copy'], ['Insights', 'chart'], ['Term check', 'clipboard'], ['Plan', 'credit']];
-    var html = '<div class="logo"><span class="mark"></span>Learnora</div>';
+    var html = '<div class="logo"><img class="mark" src="../assets/companion-happy.svg" alt="">Learnora</div>';
     items.forEach(function (it) {
       html += '<div class="nav-item' + (it[0] === active ? ' active' : '') + '">' + icon(it[1]) + it[0] + '</div>';
     });

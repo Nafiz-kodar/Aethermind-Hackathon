@@ -159,7 +159,8 @@ img { display: block; }
 .app-teacher { display: flex; width: 1440px; height: 900px; background: var(--color-bg-canvas); }
 .sidebar { width: 264px; flex: none; background: var(--color-bg-surface); border-right: 1px solid var(--color-border-default); padding: 24px 16px; display: flex; flex-direction: column; gap: 4px; }
 .logo { display: flex; align-items: center; gap: 10px; padding: 0 12px 24px; font: 600 24px/1 var(--font-display); }
-.logo .mark { width: 30px; height: 30px; border-radius: 50%; background: var(--color-accent-companion); }
+.mark { display: block; flex: none; width: auto; height: 32px; }
+.logo .mark { height: 38px; }
 .nav-item { display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 12px; border-radius: var(--radius-sm); color: var(--color-text-secondary); font: 500 14px/1 var(--font-ui); }
 .nav-item.active { background: var(--color-bg-brand-wash); color: var(--color-text-brand); }
 .plan-pill { margin-top: auto; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--color-accent-companion-wash); font: 400 12px/1.35 var(--font-ui); color: var(--color-text-secondary); }

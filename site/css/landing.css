@@ -13,6 +13,7 @@ body.lp { background: var(--color-bg-canvas); color: var(--color-text-primary); 
 
 /* ---------- Nav ---------- */
 .nav { display: flex; align-items: center; gap: 32px; height: 76px; }
+.nav .logo .mark { height: 46px; }
 .nav .logo { padding: 0; font-size: 26px; color: var(--color-text-primary); }
 .nav .links { display: flex; gap: 28px; margin-left: 16px; font: 500 15px/1 var(--font-ui); }
 .nav .links a { color: var(--color-text-secondary); }
@@ -120,7 +121,7 @@ body.lp { background: var(--color-bg-canvas); color: var(--color-text-primary); 
 
 .phone { width: 340px; margin: 0 auto; background: var(--color-bg-canvas); border-radius: 44px; box-shadow: 0 0 0 10px #1F2733, var(--shadow-lift); padding: 26px 18px 22px; display: flex; flex-direction: column; gap: 14px; }
 .phone .ph-top { display: flex; align-items: center; gap: 8px; }
-.phone .ph-top .mark { width: 24px; height: 24px; border-radius: 50%; background: var(--mint-400); }
+.phone .ph-top .mark { height: 30px; }
 .phone .ph-top .nm { font: 600 18px/1 var(--font-display); }
 .langs { margin-left: auto; display: flex; padding: 3px; background: var(--paper-100); border-radius: 999px; }
 .langs button { padding: 6px 12px; border-radius: 999px; font: 500 13px/1.2 var(--font-ui); color: var(--color-text-secondary); }
@@ -170,7 +171,7 @@ body.lp { background: var(--color-bg-canvas); color: var(--color-text-primary); 
 /* ---------- Footer ---------- */
 .footer { padding-block: 48px 56px; display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: center; font: 400 14px/1.5 var(--font-ui); color: var(--color-text-tertiary); }
 .footer .logo { padding: 0; font-size: 20px; color: var(--color-text-primary); }
-.footer .logo .mark { width: 22px; height: 22px; }
+.footer .logo .mark { height: 30px; }
 .footer nav { display: flex; gap: 24px; margin-left: auto; }
 .footer nav a { color: var(--color-text-secondary); }
 
