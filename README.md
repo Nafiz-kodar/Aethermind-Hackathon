@@ -1,103 +1,106 @@
-# Learnora: every lesson listens
+# Learnora
 
-**A platform for children's language skills, helping identify the signs of dyslexia early.**
+**Language-skills learning for Grades 1–5, with early identification of dyslexia built into every lesson.**
 
-Learnora covers the four language skills (reading, writing, listening and speaking) for children from Grade 1 to Grade 5. Teachers assign ready-made lessons by class and level, and every child gets their own version of each lesson. Every lesson also watches for early signs of dyslexia. Parents and teachers see how each child is doing and what to do next.
+[![Live demo](https://img.shields.io/badge/demo-learnora--lexic.netlify.app-1f7a8c)](https://learnora-lexic.netlify.app/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-> **Aethermind 2026: The National Innovation Challenge** (BUCC, BRAC University)
-> Category: **Education (Edtech)** · SDG target: **4.5** (equal access to education for children with disabilities), with **4.1.1(a)** (minimum reading level in the early grades)
-> Team **LEXIC**: Nafiz Ahmed Nafi (Product, Design & AI) · Md Rafid Bin Hassan (Data, Research & Business)
-
-🔗 **Live demo:** _add the Netlify URL here after deploying_
+**Live demo:** https://learnora-lexic.netlify.app/
 
 ---
 
-## What this repo holds (Round 1)
+## Overview
 
-This is the **static frontend mockup** for Round 1: plain HTML, CSS and a little JavaScript for navigation. All results on screen are **simulated**.
+Learnora is a learning platform for primary-school children that covers all four language skills: **reading, writing, listening and speaking**. Teachers assign curriculum-aligned lessons by class and level, and each child receives a version of the lesson adapted to their level. As children work, every lesson also records patterns linked to dyslexia, so at-risk learners can be identified and supported early rather than after years of falling behind.
 
-There is **no backend, database, API or AI code** in this repo. The Aethermind rulebook does not allow that code before **11 December 2026, 12:00 PM**. It will be added during the build phase.
+Teachers, children and parents each have their own view:
+
+- **Teachers** set up classrooms, assign lessons, run term checks and see class-wide insights with recommended next steps.
+- **Children** work through short, friendly activities designed for tablets, with on-screen support when they need it.
+- **Parents** receive a weekly report on their child's progress, in English and Bangla.
+
+## Competition
+
+| | |
+|---|---|
+| **Event** | Aethermind 2026: The National Innovation Challenge (BUCC, BRAC University) |
+| **Category** | Education (EdTech) |
+| **SDG alignment** | Target **4.5**: equal access to education for children with disabilities<br>Indicator **4.1.1(a)**: minimum proficiency in reading in the early grades |
+| **Team** | LEXIC |
+
+### Team LEXIC
+
+| Member | Role |
+|---|---|
+| Nafiz Ahmed Nafi | Product, Design & AI |
+| Md Rafid Bin Hassan | Data, Research & Business |
+
+## Project status
+
+This repository contains the **Round 1 interactive prototype**: a static frontend that shows the full product experience. All data and results shown are simulated.
+
+Under the competition rules, backend, database, API and AI code is developed in the build phase, which opens on **11 December 2026**. That code will be added to this repository then.
 
 ## Screens
 
-Open `site/index.html` (or the live demo) to see every screen as a thumbnail. Click a screen to open it, then use the **← →** keys to move between screens.
+The prototype has 14 screens across the teacher, child and parent journeys. Open the [live demo](https://learnora-lexic.netlify.app/) to see them all, then use the **← / →** arrow keys to move between screens.
 
-| # | Screen | Who · device |
-|---|---|---|
-| 01 | Create a classroom: class (Grade 1–5), starting level, school year, the four skills, seats | Teacher · desktop |
-| 01b | Curriculum map: Grade 2 terms, units, year goals, levels, support track | Teacher · desktop |
-| 02 | Lesson library: class → term → unit, Unit 6 "Monsoon and rivers" | Teacher · desktop |
-| 03 | Assign a lesson and the week 7 re-check (Term check consent) | Teacher · desktop |
-| 04 | Child home: today's lesson, my four skills, my practice | Child · tablet |
-| 05a | Read: short passage, words light up, sound-by-sound help | Child · tablet |
-| 05b | Write: on-screen board, or write on paper and upload a photo | Child · tablet |
-| 05c | Listen: pick the picture, then build the sentence | Child · tablet |
-| 05d | Speak: retell a story in order, recorded, with feedback | Child · tablet |
-| 05e | Grade 1 sound game: "sh" or "ch", then trace "sh" | Child · tablet |
-| 06 | Same lesson, two versions: two children at different levels, with reasons | Teacher · desktop |
-| 07 | Insights: class × four skills grid, group ideas, alerts, Term check results | Teacher · desktop |
-| 08 | Weekly parent report on the four skills (English + বাংলা) | Parent · phone |
-| 09 | Plans: school plans, learning-centre plan, free plan, parent plan | School / parent · desktop |
+| # | Screen | User | Device |
+|---|---|---|---|
+| 01 | [Create a classroom](https://learnora-lexic.netlify.app/screens/01-create-classroom.html): grade, starting level, school year, skills and seats | Teacher | Desktop |
+| 01b | [Curriculum map](https://learnora-lexic.netlify.app/screens/01b-curriculum.html): terms, units, year goals, levels and support track | Teacher | Desktop |
+| 02 | [Lesson library](https://learnora-lexic.netlify.app/screens/02-lesson-library.html): browse by class, term and unit | Teacher | Desktop |
+| 03 | [Assign a lesson and term check](https://learnora-lexic.netlify.app/screens/03-assign-term-check.html): scheduling and consent for the week 7 re-check | Teacher | Desktop |
+| 04 | [Child home](https://learnora-lexic.netlify.app/screens/04-child-home.html): today's lesson, skill progress and practice | Child | Tablet |
+| 05a | [Read](https://learnora-lexic.netlify.app/screens/05a-child-read.html): guided passage with word highlighting and sound-by-sound help | Child | Tablet |
+| 05b | [Write](https://learnora-lexic.netlify.app/screens/05b-child-write.html): on-screen writing board or photo upload of handwritten work | Child | Tablet |
+| 05c | [Listen](https://learnora-lexic.netlify.app/screens/05c-child-listen.html): picture matching and sentence building | Child | Tablet |
+| 05d | [Speak](https://learnora-lexic.netlify.app/screens/05d-child-speak.html): recorded story retelling with feedback | Child | Tablet |
+| 05e | [Grade 1 sound game](https://learnora-lexic.netlify.app/screens/05e-child-g1-sounds.html): phoneme discrimination and letter tracing | Child | Tablet |
+| 06 | [Personalisation](https://learnora-lexic.netlify.app/screens/06-personalisation.html): one lesson adapted for two children at different levels | Teacher | Desktop |
+| 07 | [Teacher insights](https://learnora-lexic.netlify.app/screens/07-teacher-insights.html): class-by-skill overview, grouping suggestions, alerts and term check results | Teacher | Desktop |
+| 08 | [Parent portal](https://learnora-lexic.netlify.app/screens/08-parent-portal.html): weekly progress report in English and Bangla | Parent | Phone |
+| 09 | [Plans](https://learnora-lexic.netlify.app/screens/09-plans.html): school, learning-centre, free and parent plans | School / Parent | Desktop |
 
-## Folder structure
+## Tech stack
+
+- HTML, CSS and vanilla JavaScript, with no frameworks or build tools
+- A shared design-token layer (`css/tokens.css`) for colour, spacing and typography
+- Accessibility-minded typefaces chosen for early and struggling readers: Andika, Lexend, Fredoka and Hind Siliguri (for Bangla)
+- Hosted on Netlify
+
+## Repository structure
 
 ```
 .
-├── site/                      ← the website (Netlify publishes this folder)
-│   ├── index.html             landing page with all screens
-│   ├── 404.html               "page not found" page
-│   ├── screens/               the 14 product screens (01 … 09)
-│   ├── css/
-│   │   ├── tokens.css         design tokens (colours, spacing, type)
-│   │   └── app.css            components and app layouts
-│   ├── js/
-│   │   └── app.js             icons, teacher sidebar, screen navigation, fit-to-window
-│   ├── data/
-│   │   ├── mock.js            simulated class data (Grade 2B, 32 children)
-│   │   ├── curriculum.js      Grade 1–5 curriculum outline
-│   │   └── demo-units.js      the two demo units
-│   └── assets/                companion illustrations (SVG)
-├── netlify.toml               Netlify settings (no build step)
-├── LICENSE                    MIT
+├── site/                 Website root (published by Netlify)
+│   ├── index.html        Landing page with an overview of every screen
+│   ├── 404.html          Not-found page
+│   ├── screens/          The 14 product screens
+│   ├── css/              Design tokens and component styles
+│   ├── js/               Icons, navigation and layout scaling
+│   ├── data/             Simulated class, curriculum and lesson data
+│   └── assets/           Illustrations
+├── netlify.toml          Hosting configuration and HTTP headers
+├── LICENSE
 └── README.md
 ```
 
-## Run it locally
+## Running locally
 
-You don't need to install anything. Either open `site/index.html` in a browser, or serve the folder:
+No installation is needed. Serve the `site/` folder with any static web server:
 
 ```sh
 cd site
 python3 -m http.server 8080
-# then open http://localhost:8080
 ```
 
-Fonts (Andika, Lexend, Fredoka, Hind Siliguri) load from Google Fonts, so the first load needs internet.
+Then open http://localhost:8080. Fonts load from Google Fonts, so the first load needs an internet connection.
 
-## Deploy to Netlify
+## Deployment
 
-The site has no build step. `netlify.toml` tells Netlify to publish the `site/` folder.
-
-**Option A: from GitHub (recommended, updates on every push)**
-1. Push this repo to GitHub (public).
-2. In Netlify: **Add new site → Import an existing project → GitHub** and pick this repo.
-3. Leave the build command empty. The publish directory is read from `netlify.toml` (`site`).
-4. Click **Deploy**. You can rename the site under **Site configuration → Change site name** (for example `learnora-demo.netlify.app`).
-
-**Option B: drag and drop**
-Go to [app.netlify.com/drop](https://app.netlify.com/drop) and drop the `site/` folder.
-
-**Option C: Netlify CLI**
-```sh
-npm install -g netlify-cli
-netlify login
-netlify deploy --prod      # uses netlify.toml, publishes site/
-```
-
-## Built with
-
-HTML, CSS and vanilla JavaScript. No frameworks and no build tools.
+The site is deployed on Netlify from the `main` branch, so every push to `main` is published automatically. `netlify.toml` sets the publish directory to `site/`, and there is no build step.
 
 ## License
 
-[MIT](LICENSE) © 2026 Team LEXIC
+Released under the [MIT License](LICENSE). © 2026 Team LEXIC.
