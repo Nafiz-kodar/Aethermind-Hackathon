@@ -1,6 +1,7 @@
 # Learnora
 
-**Language-skills learning for Grades 1–5, with early identification of dyslexia built into every lesson.**
+## **Language-skills learning for Grades 1–5, with early identification of dyslexia built into every lesson.**
+
 
 [![Live demo](https://img.shields.io/badge/demo-learnora--lexic.netlify.app-1f7a8c)](https://learnora-lexic.netlify.app/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
